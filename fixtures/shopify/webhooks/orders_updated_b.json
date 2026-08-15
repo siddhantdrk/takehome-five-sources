@@ -1,0 +1,16 @@
+{
+  "_delivery": {
+    "webhook_id": "2a91d477-0c3b-4d2e-8f0a-115ec7b4499f",
+    "topic": "orders/updated",
+    "shop_domain": "harlowandfinch.com",
+    "api_version": "2025-07",
+    "triggered_at": "2026-08-10T16:12:00Z",
+    "received_at": "2026-08-10T16:10:00Z"
+  },
+  "payload": {
+    "id": 5501234500004,
+    "name": "#1203",
+    "financial_status": "pending",
+    "updated_at": "2026-08-10T16:12:00Z"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tp_biz_harlow-finch",
+  "displayName": "Harlow & Finch",
+  "identifyingName": "harlowandfinch.com",
+  "websiteUrl": "https://harlowandfinch.com",
+  "trustScore": 3.6,
+  "stars": 3.5,
+  "numberOfReviews": {
+    "total": 1247,
+    "usedForTrustScoreCalculation": 1247,
+    "oneStar": 144,
+    "twoStars": 192,
+    "threeStars": 144,
+    "fourStars": 288,
+    "fiveStars": 480
+  },
+  "categories": [
+    {
+      "id": "home_goods_store",
+      "name": "Home Goods Store"
+    },
+    {
+      "id": "furniture_store",
+      "name": "Furniture Store"
+    }
+  ]
+}

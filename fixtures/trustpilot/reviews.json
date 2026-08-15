@@ -1,0 +1,458 @@
+{
+  "reviews": [
+    {
+      "id": "tp_harlow-finch_0000",
+      "stars": 2,
+      "title": "Refund took almost a month",
+      "text": "Product was fine, I just ordered the wrong size. Sent it back the day I got it and did not see the refund for 26 days. Three emails before anyone replied.",
+      "language": "en",
+      "createdAt": "2026-04-05T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 5,
+      "consumer": {
+        "id": "c_000000",
+        "displayName": "Adaeze D.",
+        "numberOfReviews": 6,
+        "countryCode": "US"
+      },
+      "companyReply": {
+        "text": "We are sorry about the delay here and are working through a backlog in our returns facility.",
+        "createdAt": "2026-01-25T16:00:00Z"
+      }
+    },
+    {
+      "id": "tp_harlow-finch_0001",
+      "stars": 2,
+      "title": "$7.95 to return? Not stated clearly",
+      "text": "Nowhere in the checkout does it say returns cost you eight dollars. Found out when the refund came through short. Feels sneaky.",
+      "language": "en",
+      "createdAt": "2026-07-02T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 2,
+      "consumer": {
+        "id": "c_000001",
+        "displayName": "Adaeze C.",
+        "numberOfReviews": 19,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0002",
+      "stars": 1,
+      "title": "Still waiting on my refund",
+      "text": "Returned two items three weeks ago, tracking says they received them, still nothing. Support keeps telling me to wait another five business days.",
+      "language": "en",
+      "createdAt": "2026-01-03T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 6,
+      "consumer": {
+        "id": "c_000002",
+        "displayName": "Jonah D.",
+        "numberOfReviews": 1,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0003",
+      "stars": 4,
+      "title": "Great products, slow refunds",
+      "text": "I have ordered five times and the quality is consistently excellent. The one time I needed to return something the exchange was painless but the refund on the price difference took forever.",
+      "language": "en",
+      "createdAt": "2026-01-16T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 0,
+      "consumer": {
+        "id": "c_000003",
+        "displayName": "Renee C.",
+        "numberOfReviews": 18,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0004",
+      "stars": 5,
+      "title": "Easy exchange",
+      "text": "Needed a different size, chatted with support, had a label in ten minutes and the replacement shipped before they even received the original. Genuinely impressed.",
+      "language": "en",
+      "createdAt": "2026-07-17T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 7,
+      "consumer": {
+        "id": "c_000004",
+        "displayName": "Talia B.",
+        "numberOfReviews": 12,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0005",
+      "stars": 2,
+      "title": "Return label took six days to arrive",
+      "text": "Requested a return and then waited almost a week for the label email. That eats into the 30 day window and nobody seems to account for that.",
+      "language": "en",
+      "createdAt": "2026-07-21T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 5,
+      "consumer": {
+        "id": "c_000005",
+        "displayName": "Tomas F.",
+        "numberOfReviews": 9,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0006",
+      "stars": 3,
+      "title": "Policy says 30 days",
+      "text": "Policy says 30 days and ten business days to process. It took them 24 days to process mine. Technically they honoured it, but manage your expectations.",
+      "language": "en",
+      "createdAt": "2026-01-14T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 3,
+      "consumer": {
+        "id": "c_000006",
+        "displayName": "Marcus B.",
+        "numberOfReviews": 6,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0007",
+      "stars": 5,
+      "title": "Best linen I have bought",
+      "text": "The duvet cover is worth every penny. Heavy, cool, and it has softened beautifully over six months.",
+      "language": "en",
+      "createdAt": "2026-03-15T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 4,
+      "consumer": {
+        "id": "c_000007",
+        "displayName": "Nadia H.",
+        "numberOfReviews": 14,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0008",
+      "stars": 5,
+      "title": "Lovely quality throughout",
+      "text": "Everything I have bought from here feels considered. Packaging is nice too, minimal and no plastic.",
+      "language": "en",
+      "createdAt": "2026-05-10T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 0,
+      "consumer": {
+        "id": "c_000008",
+        "displayName": "Tomas R.",
+        "numberOfReviews": 12,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0009",
+      "stars": 4,
+      "title": "Good but shipping is slow",
+      "text": "Took nine days to arrive which is a long time these days. Product itself is lovely.",
+      "language": "en",
+      "createdAt": "2026-07-28T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 1,
+      "consumer": {
+        "id": "c_000009",
+        "displayName": "Owen F.",
+        "numberOfReviews": 21,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0010",
+      "stars": 5,
+      "title": "Customer service is excellent",
+      "text": "Had a question about rug sizing and got a genuinely useful answer from a human within a couple of hours.",
+      "language": "en",
+      "createdAt": "2025-12-05T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 3,
+      "consumer": {
+        "id": "c_000010",
+        "displayName": "Sarah O.",
+        "numberOfReviews": 10,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0011",
+      "stars": 1,
+      "title": "Damaged on arrival, poor response",
+      "text": "Vase arrived in pieces. Took four days to get a response and then they wanted photos of the box, the packing, and the label before doing anything.",
+      "language": "en",
+      "createdAt": "2026-07-25T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 4,
+      "consumer": {
+        "id": "c_000011",
+        "displayName": "Sofia M.",
+        "numberOfReviews": 14,
+        "countryCode": "US"
+      },
+      "companyReply": {
+        "text": "This is not the experience we want. Please reach out to care@harlowandfinch.com and we will make it right.",
+        "createdAt": "2025-11-23T16:00:00Z"
+      }
+    },
+    {
+      "id": "tp_harlow-finch_0012",
+      "stars": 4,
+      "title": "Solid, would order again",
+      "text": "Second order. Both times the product matched the photos closely which is rare.",
+      "language": "en",
+      "createdAt": "2026-01-01T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 4,
+      "consumer": {
+        "id": "c_000012",
+        "displayName": "Rafael C.",
+        "numberOfReviews": 12,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0013",
+      "stars": 5,
+      "title": "The candles are addictive",
+      "text": "Fig one especially. Burns clean for the full sixty hours they claim.",
+      "language": "en",
+      "createdAt": "2026-04-03T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 6,
+      "consumer": {
+        "id": "c_000013",
+        "displayName": "Grant V.",
+        "numberOfReviews": 3,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0014",
+      "stars": 3,
+      "title": "Mixed bag",
+      "text": "The mugs are beautiful. The sheet set pilled after two months. Support offered a partial credit which was fair.",
+      "language": "en",
+      "createdAt": "2026-06-07T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 0,
+      "consumer": {
+        "id": "c_000014",
+        "displayName": "Lars N.",
+        "numberOfReviews": 1,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0015",
+      "stars": 5,
+      "title": "Beautiful stoneware",
+      "text": "The reactive glaze means every piece is slightly different. Mine are lovely.",
+      "language": "en",
+      "createdAt": "2026-01-09T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 8,
+      "consumer": {
+        "id": "c_000015",
+        "displayName": "Beatrix R.",
+        "numberOfReviews": 10,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0016",
+      "stars": 4,
+      "title": "Happy overall",
+      "text": "Good products, fair prices for what you get, site is easy to use.",
+      "language": "en",
+      "createdAt": "2026-06-11T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 5,
+      "consumer": {
+        "id": "c_000016",
+        "displayName": "Nadia C.",
+        "numberOfReviews": 10,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0017",
+      "stars": 2,
+      "title": "Out of stock after ordering",
+      "text": "Ordered a throw, got a cancellation email two days later saying it was out of stock. The site said it was available when I ordered.",
+      "language": "en",
+      "createdAt": "2026-03-22T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 6,
+      "consumer": {
+        "id": "c_000017",
+        "displayName": "Malik O.",
+        "numberOfReviews": 8,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0018",
+      "stars": 5,
+      "title": "My favourite home brand",
+      "text": "Have slowly furnished most of my bedroom from here. Consistent quality.",
+      "language": "en",
+      "createdAt": "2026-01-31T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 7,
+      "consumer": {
+        "id": "c_000018",
+        "displayName": "Renee M.",
+        "numberOfReviews": 6,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0019",
+      "stars": 4,
+      "title": "Nice, if pricey",
+      "text": "You are paying a premium but the materials are genuinely better than the mid-market alternatives I tried first.",
+      "language": "en",
+      "createdAt": "2025-12-11T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 6,
+      "consumer": {
+        "id": "c_000019",
+        "displayName": "Imani L.",
+        "numberOfReviews": 12,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0020",
+      "stars": 5,
+      "title": "Fast shipping this time",
+      "text": "Ordered Monday, arrived Thursday. Better than my last order.",
+      "language": "en",
+      "createdAt": "2026-02-16T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 5,
+      "consumer": {
+        "id": "c_000020",
+        "displayName": "Ines R.",
+        "numberOfReviews": 14,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0021",
+      "stars": 3,
+      "title": "Colours run warm",
+      "text": "Two things I have ordered read warmer in person than on the site. Not wrong exactly, just be aware.",
+      "language": "en",
+      "createdAt": "2026-02-21T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 3,
+      "consumer": {
+        "id": "c_000021",
+        "displayName": "Callum V.",
+        "numberOfReviews": 11,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0022",
+      "stars": 5,
+      "title": "Excellent",
+      "text": "No notes. Everything has been great across four orders.",
+      "language": "en",
+      "createdAt": "2026-06-28T16:00:00Z",
+      "isVerified": false,
+      "numberOfLikes": 0,
+      "consumer": {
+        "id": "c_000022",
+        "displayName": "Tomas O.",
+        "numberOfReviews": 7,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0023",
+      "stars": 4,
+      "title": "Good quality control",
+      "text": "Nothing has arrived damaged or defective across several orders, which I appreciate.",
+      "language": "en",
+      "createdAt": "2026-01-01T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 9,
+      "consumer": {
+        "id": "c_000023",
+        "displayName": "Sofia P.",
+        "numberOfReviews": 20,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0024",
+      "stars": 1,
+      "title": "Cancelled my order with no explanation",
+      "text": "Order was cancelled six days after I placed it with a two line email. Refund did come back but it took another two weeks.",
+      "language": "en",
+      "createdAt": "2026-03-23T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 7,
+      "consumer": {
+        "id": "c_000024",
+        "displayName": "Renee L.",
+        "numberOfReviews": 17,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    },
+    {
+      "id": "tp_harlow-finch_0025",
+      "stars": 5,
+      "title": "Worth the money",
+      "text": "Bought the wool runner for a hallway and it has held up to a dog and two kids.",
+      "language": "en",
+      "createdAt": "2026-05-10T16:00:00Z",
+      "isVerified": true,
+      "numberOfLikes": 8,
+      "consumer": {
+        "id": "c_000025",
+        "displayName": "Grant N.",
+        "numberOfReviews": 18,
+        "countryCode": "US"
+      },
+      "companyReply": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "next-page",
+      "href": null
+    }
+  ]
+}

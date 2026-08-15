@@ -1,0 +1,185 @@
+{
+  "products": [
+    {
+      "id": 887301,
+      "name": "Ridgeline Flannel Shirt (Men's)",
+      "external_product_id": "7401234500002",
+      "product_url": "https://harlowandfinch.com/products/ridgeline-flannel-shirt",
+      "product_score": 4.2,
+      "reviews_count": 9
+    },
+    {
+      "id": 887302,
+      "name": "Ridgeline Flannel Shirt Jacket",
+      "external_product_id": "7401234500003",
+      "product_url": "https://harlowandfinch.com/products/ridgeline-flannel-shirt-jacket",
+      "product_score": 4.6,
+      "reviews_count": 5
+    },
+    {
+      "id": 887303,
+      "name": "Marlow Waffle Throw",
+      "external_product_id": "7401234500001",
+      "product_url": "https://harlowandfinch.com/products/marlow-waffle-throw",
+      "product_score": 4.7,
+      "reviews_count": 4
+    },
+    {
+      "id": 887304,
+      "name": "Aubrey Linen Duvet Cover",
+      "external_product_id": "7401234500004",
+      "product_url": "https://harlowandfinch.com/products/aubrey-linen-duvet-cover",
+      "product_score": 4.4,
+      "reviews_count": 3
+    },
+    {
+      "id": 887500,
+      "name": "Wick & Ash Candle — Fig",
+      "external_product_id": "7401234500005",
+      "product_url": "https://harlowandfinch.com/products/wick-and-ash-candle-fig",
+      "product_score": 4.8,
+      "reviews_count": 2
+    },
+    {
+      "id": 887501,
+      "name": "Wick & Ash Candle — Cedar",
+      "external_product_id": "7401234500006",
+      "product_url": "https://harlowandfinch.com/products/wick-and-ash-candle-cedar",
+      "product_score": 4.4,
+      "reviews_count": 5
+    },
+    {
+      "id": 887502,
+      "name": "Fenwick Wool Runner 2x8",
+      "external_product_id": "7401234500008",
+      "product_url": "https://harlowandfinch.com/products/fenwick-wool-runner-2x8",
+      "product_score": 4,
+      "reviews_count": 4
+    },
+    {
+      "id": 887503,
+      "name": "Corbin Cotton Robe",
+      "external_product_id": "7401234500009",
+      "product_url": "https://harlowandfinch.com/products/corbin-cotton-robe",
+      "product_score": 4.4,
+      "reviews_count": 0
+    },
+    {
+      "id": 887504,
+      "name": "Bellamy Sateen Sheet Set",
+      "external_product_id": "7401234500010",
+      "product_url": "https://harlowandfinch.com/products/bellamy-sateen-sheet-set",
+      "product_score": 4.7,
+      "reviews_count": 3
+    },
+    {
+      "id": 887505,
+      "name": "Ridge Hollow Throw Pillow",
+      "external_product_id": "7401234500012",
+      "product_url": "https://harlowandfinch.com/products/ridge-hollow-throw-pillow",
+      "product_score": 4,
+      "reviews_count": 3
+    },
+    {
+      "id": 887506,
+      "name": "Bramble Waffle Throw",
+      "external_product_id": "7401234500013",
+      "product_url": "https://harlowandfinch.com/products/bramble-waffle-throw",
+      "product_score": 3.7,
+      "reviews_count": 2
+    },
+    {
+      "id": 887507,
+      "name": "Calder Stoneware Bowl",
+      "external_product_id": "7401234500015",
+      "product_url": "https://harlowandfinch.com/products/calder-stoneware-bowl",
+      "product_score": 4.4,
+      "reviews_count": 1
+    },
+    {
+      "id": 887508,
+      "name": "Thatcher Chore Coat",
+      "external_product_id": "7401234500020",
+      "product_url": "https://harlowandfinch.com/products/thatcher-chore-coat",
+      "product_score": 4.9,
+      "reviews_count": 2
+    },
+    {
+      "id": 887509,
+      "name": "Thatcher Bath Sheet",
+      "external_product_id": "7401234500023",
+      "product_url": "https://harlowandfinch.com/products/thatcher-bath-sheet",
+      "product_score": 3.8,
+      "reviews_count": 5
+    },
+    {
+      "id": 887510,
+      "name": "Corbin Cutting Board",
+      "external_product_id": "7401234500024",
+      "product_url": "https://harlowandfinch.com/products/corbin-cutting-board",
+      "product_score": 3.5,
+      "reviews_count": 1
+    },
+    {
+      "id": 887511,
+      "name": "Wren Waffle Throw",
+      "external_product_id": "7401234500027",
+      "product_url": "https://harlowandfinch.com/products/wren-waffle-throw",
+      "product_score": 5,
+      "reviews_count": 3
+    },
+    {
+      "id": 887512,
+      "name": "Norwood Cotton Robe",
+      "external_product_id": "7401234500030",
+      "product_url": "https://harlowandfinch.com/products/norwood-cotton-robe",
+      "product_score": 3.6,
+      "reviews_count": 3
+    },
+    {
+      "id": 887513,
+      "name": "Fenwick Merino Beanie",
+      "external_product_id": "7401234500035",
+      "product_url": "https://harlowandfinch.com/products/fenwick-merino-beanie",
+      "product_score": 3.7,
+      "reviews_count": 2
+    },
+    {
+      "id": 887514,
+      "name": "Bramble Bath Sheet",
+      "external_product_id": "7401234500037",
+      "product_url": "https://harlowandfinch.com/products/bramble-bath-sheet",
+      "product_score": 4.8,
+      "reviews_count": 1
+    },
+    {
+      "id": 887515,
+      "name": "Thatcher Cutting Board",
+      "external_product_id": "7401234500038",
+      "product_url": "https://harlowandfinch.com/products/thatcher-cutting-board",
+      "product_score": 3.7,
+      "reviews_count": 3
+    },
+    {
+      "id": 887516,
+      "name": "Calder Throw Pillow",
+      "external_product_id": "7401234500039",
+      "product_url": "https://harlowandfinch.com/products/calder-throw-pillow",
+      "product_score": 3.6,
+      "reviews_count": 2
+    },
+    {
+      "id": 887517,
+      "name": "Halden Dinner Plate",
+      "external_product_id": "7401234500040",
+      "product_url": "https://harlowandfinch.com/products/halden-dinner-plate",
+      "product_score": 3.6,
+      "reviews_count": 1
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "per_page": 100,
+    "total": 22
+  }
+}

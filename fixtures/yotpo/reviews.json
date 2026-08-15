@@ -1,0 +1,1161 @@
+{
+  "reviews": [
+    {
+      "id": 55501,
+      "score": 4,
+      "votes_up": 12,
+      "votes_down": 0,
+      "content": "Love the fabric. I am usually a medium and the medium was enormous through the body. Kept it because the flannel is so good but I am basically swimming in it.",
+      "title": "Great shirt but runs big",
+      "created_at": "2025-07-31T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887301,
+      "user": {
+        "user_id": 700001,
+        "display_name": "Rafael R.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55502,
+      "score": 5,
+      "votes_up": 14,
+      "votes_down": 3,
+      "content": "Read the other reviews and ordered a small instead of my usual medium. Fits exactly how I wanted. Do not skip the sizing advice on this one.",
+      "title": "Sized down and it is perfect",
+      "created_at": "2025-08-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887301,
+      "user": {
+        "user_id": 700002,
+        "display_name": "Nadia W.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55503,
+      "score": 4,
+      "votes_up": 11,
+      "votes_down": 0,
+      "content": "Quality is genuinely excellent, but the cut is boxy. Very roomy in the chest and shoulders compared to other flannels I own in the same size.",
+      "title": "Boxy through the chest",
+      "created_at": "2026-01-19T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RFS-M",
+      "product_id": 887301,
+      "user": {
+        "user_id": 700003,
+        "display_name": "Tomas P.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55504,
+      "score": 5,
+      "votes_up": 8,
+      "votes_down": 2,
+      "content": "The brushed cotton is heavier than I expected in a good way. Horn buttons are a nice touch. Washed twice, no shrinkage or pilling.",
+      "title": "Best flannel I own",
+      "created_at": "2025-11-12T16:00:00Z",
+      "verified_buyer": false,
+      "sku": null,
+      "product_id": 887301,
+      "user": {
+        "user_id": 700004,
+        "display_name": "Rafael H.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55505,
+      "score": 4,
+      "votes_up": 0,
+      "votes_down": 2,
+      "content": "Fair warning, this runs at least a full size large. I exchanged for a smaller size and it is now my favourite shirt.",
+      "title": "Order one size smaller",
+      "created_at": "2026-05-07T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RFSJ-M",
+      "product_id": 887301,
+      "user": {
+        "user_id": 700005,
+        "display_name": "Beatrix B.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55506,
+      "score": 3,
+      "votes_up": 2,
+      "votes_down": 2,
+      "content": "Body fit is loose and the sleeves run long on me. I am 5 foot 9. If you are shorter, expect to cuff them.",
+      "title": "Sleeves are long",
+      "created_at": "2026-07-20T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RFS-L",
+      "product_id": 887301,
+      "user": {
+        "user_id": 700006,
+        "display_name": "Lars L.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55507,
+      "score": 5,
+      "votes_up": 5,
+      "votes_down": 3,
+      "content": "Shipped fast, packaged nicely, and the fabric feels like it will last years. No notes on the material at all.",
+      "title": "Quality is great",
+      "created_at": "2026-07-02T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887301,
+      "user": {
+        "user_id": 700007,
+        "display_name": "Adaeze B.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55508,
+      "score": 4,
+      "votes_up": 9,
+      "votes_down": 2,
+      "content": "This is cut generously. If you want a relaxed drape, take your normal size. If you want anything close to fitted, go down one.",
+      "title": "True to size if you like it loose",
+      "created_at": "2025-09-29T16:00:00Z",
+      "verified_buyer": false,
+      "sku": "HF-RFSJ-L",
+      "product_id": 887301,
+      "user": {
+        "user_id": 700008,
+        "display_name": "Adaeze D.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55509,
+      "score": 2,
+      "votes_up": 4,
+      "votes_down": 1,
+      "content": "Ordered my usual XL and it fit like a 2XL. Returned it. The return itself took about three weeks to refund which was frustrating.",
+      "title": "Had to return, way too big",
+      "created_at": "2025-10-27T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RFS-XL",
+      "product_id": 887301,
+      "user": {
+        "user_id": 700009,
+        "display_name": "Elena P.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55510,
+      "score": 5,
+      "votes_up": 0,
+      "votes_down": 0,
+      "content": "Took my normal medium and it fits exactly as expected over a tee. No adjustment needed.",
+      "title": "True to size",
+      "created_at": "2026-06-03T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RFSJ-M",
+      "product_id": 887302,
+      "user": {
+        "user_id": 700010,
+        "display_name": "Beatrix K.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55511,
+      "score": 4,
+      "votes_up": 14,
+      "votes_down": 0,
+      "content": "Fits true but it is cut close in the shoulders. If you are broad, consider going up for layering room.",
+      "title": "Slim through the shoulders",
+      "created_at": "2025-08-04T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887302,
+      "user": {
+        "user_id": 700011,
+        "display_name": "Marcus S.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55512,
+      "score": 5,
+      "votes_up": 2,
+      "votes_down": 2,
+      "content": "The quilted lining makes this warmer than it looks. Wearing it as a light jacket most days now.",
+      "title": "Perfect layering piece",
+      "created_at": "2026-02-19T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887302,
+      "user": {
+        "user_id": 700012,
+        "display_name": "Devon C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55513,
+      "score": 4,
+      "votes_up": 6,
+      "votes_down": 2,
+      "content": "Sizing was accurate for me. Heavy in a reassuring way. Snaps feel solid.",
+      "title": "Runs true, great weight",
+      "created_at": "2026-02-04T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RFSJ-L",
+      "product_id": 887302,
+      "user": {
+        "user_id": 700013,
+        "display_name": "Grant S.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55514,
+      "score": 5,
+      "votes_up": 2,
+      "votes_down": 3,
+      "content": "Ordered my usual size and it was right. Good length, hits at the hip.",
+      "title": "Exactly what I wanted",
+      "created_at": "2026-06-08T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887302,
+      "user": {
+        "user_id": 700014,
+        "display_name": "Yuki W.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55515,
+      "score": 5,
+      "votes_up": 8,
+      "votes_down": 3,
+      "content": "The waffle texture is lovely and it got even softer after washing. Charcoal is a true deep grey, not blue-toned.",
+      "title": "So soft",
+      "created_at": "2025-10-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-MWT-CHR",
+      "product_id": 887303,
+      "user": {
+        "user_id": 700015,
+        "display_name": "Sarah B.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55516,
+      "score": 5,
+      "votes_up": 14,
+      "votes_down": 2,
+      "content": "Generous size, drapes well over a sofa. Sage is gorgeous.",
+      "title": "Beautiful throw",
+      "created_at": "2026-04-29T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887303,
+      "user": {
+        "user_id": 700016,
+        "display_name": "Yuki A.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55517,
+      "score": 4,
+      "votes_up": 6,
+      "votes_down": 3,
+      "content": "Shed some lint on the first two washes, fine after that. Would still buy again.",
+      "title": "Lovely but sheds a little",
+      "created_at": "2025-10-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887303,
+      "user": {
+        "user_id": 700017,
+        "display_name": "Lars F.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55518,
+      "score": 5,
+      "votes_up": 4,
+      "votes_down": 1,
+      "content": "Gave the first as a gift and immediately ordered another.",
+      "title": "Bought a second one",
+      "created_at": "2026-03-28T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-MWT-OAT",
+      "product_id": 887303,
+      "user": {
+        "user_id": 700018,
+        "display_name": "Priya M.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55519,
+      "score": 4,
+      "votes_up": 1,
+      "votes_down": 0,
+      "content": "Properly heavy linen, not the thin stuff. Wrinkled as expected which is the point.",
+      "title": "Real linen, real weight",
+      "created_at": "2026-02-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887304,
+      "user": {
+        "user_id": 700019,
+        "display_name": "Malik A.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55520,
+      "score": 5,
+      "votes_up": 9,
+      "votes_down": 1,
+      "content": "Expensive but the quality justifies it. Sleeps cool.",
+      "title": "Worth it",
+      "created_at": "2026-05-12T16:00:00Z",
+      "verified_buyer": false,
+      "sku": "HF-ALD-QUN",
+      "product_id": 887304,
+      "user": {
+        "user_id": 700020,
+        "display_name": "Yuki R.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55521,
+      "score": 3,
+      "votes_up": 14,
+      "votes_down": 0,
+      "content": "The bone read much more yellow in person than on screen. Kept it but it was not what I pictured.",
+      "title": "Colour was off",
+      "created_at": "2026-03-11T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887304,
+      "user": {
+        "user_id": 700021,
+        "display_name": "Corey A.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55522,
+      "score": 5,
+      "votes_up": 12,
+      "votes_down": 1,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Beautiful color",
+      "created_at": "2026-05-23T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887500,
+      "user": {
+        "user_id": 700022,
+        "display_name": "Grant V.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55523,
+      "score": 4,
+      "votes_up": 8,
+      "votes_down": 1,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Happy with it",
+      "created_at": "2025-11-04T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887500,
+      "user": {
+        "user_id": 700023,
+        "display_name": "Imani D.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55524,
+      "score": 3,
+      "votes_up": 9,
+      "votes_down": 1,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Good quality",
+      "created_at": "2026-04-23T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887501,
+      "user": {
+        "user_id": 700024,
+        "display_name": "Sarah P.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55525,
+      "score": 3,
+      "votes_up": 0,
+      "votes_down": 3,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Nice weight",
+      "created_at": "2025-11-13T16:00:00Z",
+      "verified_buyer": false,
+      "sku": null,
+      "product_id": 887501,
+      "user": {
+        "user_id": 700025,
+        "display_name": "Renee D.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55526,
+      "score": 5,
+      "votes_up": 6,
+      "votes_down": 0,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Better than expected",
+      "created_at": "2026-04-07T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-WAC-CED",
+      "product_id": 887501,
+      "user": {
+        "user_id": 700026,
+        "display_name": "Priya A.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55527,
+      "score": 4,
+      "votes_up": 7,
+      "votes_down": 0,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Exactly as pictured",
+      "created_at": "2026-05-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-WAC-CED",
+      "product_id": 887501,
+      "user": {
+        "user_id": 700027,
+        "display_name": "Marcus B.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55528,
+      "score": 5,
+      "votes_up": 8,
+      "votes_down": 2,
+      "content": "Good quality for the price. No complaints.",
+      "title": "Solid",
+      "created_at": "2026-05-28T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-WAC-CED",
+      "product_id": 887501,
+      "user": {
+        "user_id": 700028,
+        "display_name": "Lars R.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55529,
+      "score": 3,
+      "votes_up": 1,
+      "votes_down": 0,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Nice weight",
+      "created_at": "2026-08-07T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-FWR-28",
+      "product_id": 887502,
+      "user": {
+        "user_id": 700029,
+        "display_name": "Tomas P.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55530,
+      "score": 4,
+      "votes_up": 1,
+      "votes_down": 0,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Good quality",
+      "created_at": "2025-12-01T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887502,
+      "user": {
+        "user_id": 700030,
+        "display_name": "Imani C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55531,
+      "score": 5,
+      "votes_up": 10,
+      "votes_down": 2,
+      "content": "Arrived quickly and looks just like the photos.",
+      "title": "Solid",
+      "created_at": "2025-12-10T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-FWR-28",
+      "product_id": 887502,
+      "user": {
+        "user_id": 700031,
+        "display_name": "Imani N.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55532,
+      "score": 5,
+      "votes_up": 9,
+      "votes_down": 1,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Beautiful color",
+      "created_at": "2025-12-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887502,
+      "user": {
+        "user_id": 700032,
+        "display_name": "Rafael L.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55533,
+      "score": 5,
+      "votes_up": 12,
+      "votes_down": 3,
+      "content": "Arrived quickly and looks just like the photos.",
+      "title": "Better than expected",
+      "created_at": "2026-03-12T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887504,
+      "user": {
+        "user_id": 700033,
+        "display_name": "Nadia L.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55534,
+      "score": 5,
+      "votes_up": 1,
+      "votes_down": 3,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Exactly as pictured",
+      "created_at": "2025-09-09T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-BSS-TWN",
+      "product_id": 887504,
+      "user": {
+        "user_id": 700034,
+        "display_name": "Owen W.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55535,
+      "score": 3,
+      "votes_up": 14,
+      "votes_down": 0,
+      "content": "Good quality for the price. No complaints.",
+      "title": "Would buy again",
+      "created_at": "2026-04-30T16:00:00Z",
+      "verified_buyer": false,
+      "sku": "HF-BSS-TWN",
+      "product_id": 887504,
+      "user": {
+        "user_id": 700035,
+        "display_name": "Tomas K.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55536,
+      "score": 3,
+      "votes_up": 0,
+      "votes_down": 0,
+      "content": "Good quality for the price. No complaints.",
+      "title": "Exactly as pictured",
+      "created_at": "2025-11-15T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RHP-RST",
+      "product_id": 887505,
+      "user": {
+        "user_id": 700036,
+        "display_name": "Sarah S.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55537,
+      "score": 3,
+      "votes_up": 10,
+      "votes_down": 0,
+      "content": "Arrived quickly and looks just like the photos.",
+      "title": "Happy with it",
+      "created_at": "2025-11-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887505,
+      "user": {
+        "user_id": 700037,
+        "display_name": "Imani K.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55538,
+      "score": 4,
+      "votes_up": 8,
+      "votes_down": 0,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Good quality",
+      "created_at": "2026-02-19T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-RHP-RST",
+      "product_id": 887505,
+      "user": {
+        "user_id": 700038,
+        "display_name": "Owen W.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55539,
+      "score": 4,
+      "votes_up": 9,
+      "votes_down": 0,
+      "content": "Softer than I expected. Very happy.",
+      "title": "Solid",
+      "created_at": "2026-02-16T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887506,
+      "user": {
+        "user_id": 700039,
+        "display_name": "Jonah B.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55540,
+      "score": 5,
+      "votes_up": 7,
+      "votes_down": 2,
+      "content": "Arrived quickly and looks just like the photos.",
+      "title": "Solid",
+      "created_at": "2025-09-30T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887506,
+      "user": {
+        "user_id": 700040,
+        "display_name": "Beatrix O.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55541,
+      "score": 5,
+      "votes_up": 4,
+      "votes_down": 1,
+      "content": "Arrived quickly and looks just like the photos.",
+      "title": "Nice weight",
+      "created_at": "2025-08-27T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-CALDERS-SLA",
+      "product_id": 887507,
+      "user": {
+        "user_id": 700041,
+        "display_name": "Talia C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55542,
+      "score": 4,
+      "votes_up": 2,
+      "votes_down": 3,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Nice weight",
+      "created_at": "2026-04-27T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-THATCHER",
+      "product_id": 887508,
+      "user": {
+        "user_id": 700042,
+        "display_name": "Rafael C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55543,
+      "score": 5,
+      "votes_up": 3,
+      "votes_down": 1,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Exactly as pictured",
+      "created_at": "2025-10-04T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-THATCHER",
+      "product_id": 887508,
+      "user": {
+        "user_id": 700043,
+        "display_name": "Adaeze N.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55544,
+      "score": 5,
+      "votes_up": 10,
+      "votes_down": 1,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Good quality",
+      "created_at": "2025-11-20T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887509,
+      "user": {
+        "user_id": 700044,
+        "display_name": "Marcus H.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55545,
+      "score": 5,
+      "votes_up": 0,
+      "votes_down": 3,
+      "content": "Good quality for the price. No complaints.",
+      "title": "Exactly as pictured",
+      "created_at": "2025-11-22T16:00:00Z",
+      "verified_buyer": false,
+      "sku": null,
+      "product_id": 887509,
+      "user": {
+        "user_id": 700045,
+        "display_name": "Ines K.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55546,
+      "score": 3,
+      "votes_up": 5,
+      "votes_down": 1,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Better than expected",
+      "created_at": "2026-02-20T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-THATCHER-INK",
+      "product_id": 887509,
+      "user": {
+        "user_id": 700046,
+        "display_name": "Nadia P.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55547,
+      "score": 4,
+      "votes_up": 0,
+      "votes_down": 3,
+      "content": "Good quality for the price. No complaints.",
+      "title": "Would buy again",
+      "created_at": "2026-04-11T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887509,
+      "user": {
+        "user_id": 700047,
+        "display_name": "Jonah C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55548,
+      "score": 3,
+      "votes_up": 5,
+      "votes_down": 1,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Beautiful color",
+      "created_at": "2025-07-30T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887509,
+      "user": {
+        "user_id": 700048,
+        "display_name": "Adaeze A.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55549,
+      "score": 4,
+      "votes_up": 1,
+      "votes_down": 2,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Happy with it",
+      "created_at": "2025-11-04T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887510,
+      "user": {
+        "user_id": 700049,
+        "display_name": "Imani H.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55550,
+      "score": 3,
+      "votes_up": 1,
+      "votes_down": 2,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Happy with it",
+      "created_at": "2026-03-07T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887511,
+      "user": {
+        "user_id": 700050,
+        "display_name": "Tomas C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55551,
+      "score": 5,
+      "votes_up": 11,
+      "votes_down": 3,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Exactly as pictured",
+      "created_at": "2025-10-18T16:00:00Z",
+      "verified_buyer": false,
+      "sku": "HF-WRENWAF",
+      "product_id": 887511,
+      "user": {
+        "user_id": 700051,
+        "display_name": "Imani C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55552,
+      "score": 5,
+      "votes_up": 9,
+      "votes_down": 3,
+      "content": "Arrived quickly and looks just like the photos.",
+      "title": "Good quality",
+      "created_at": "2025-07-14T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887511,
+      "user": {
+        "user_id": 700052,
+        "display_name": "Hana H.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55553,
+      "score": 5,
+      "votes_up": 2,
+      "votes_down": 0,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Solid",
+      "created_at": "2026-05-20T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887512,
+      "user": {
+        "user_id": 700053,
+        "display_name": "Sofia R.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55554,
+      "score": 3,
+      "votes_up": 10,
+      "votes_down": 0,
+      "content": "Arrived quickly and looks just like the photos.",
+      "title": "Happy with it",
+      "created_at": "2025-12-01T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-NORWOOD",
+      "product_id": 887512,
+      "user": {
+        "user_id": 700054,
+        "display_name": "Talia C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55555,
+      "score": 3,
+      "votes_up": 7,
+      "votes_down": 2,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Good quality",
+      "created_at": "2025-12-08T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887512,
+      "user": {
+        "user_id": 700055,
+        "display_name": "Lars O.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55556,
+      "score": 4,
+      "votes_up": 5,
+      "votes_down": 2,
+      "content": "Good quality for the price. No complaints.",
+      "title": "Solid",
+      "created_at": "2025-10-04T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887513,
+      "user": {
+        "user_id": 700056,
+        "display_name": "Talia A.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55557,
+      "score": 4,
+      "votes_up": 13,
+      "votes_down": 3,
+      "content": "Softer than I expected. Very happy.",
+      "title": "Better than expected",
+      "created_at": "2026-05-09T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-FENWICK-RUS",
+      "product_id": 887513,
+      "user": {
+        "user_id": 700057,
+        "display_name": "Lars C.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55558,
+      "score": 4,
+      "votes_up": 4,
+      "votes_down": 1,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Beautiful color",
+      "created_at": "2026-06-02T16:00:00Z",
+      "verified_buyer": true,
+      "sku": "HF-BRAMBLE",
+      "product_id": 887514,
+      "user": {
+        "user_id": 700058,
+        "display_name": "Imani K.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55559,
+      "score": 5,
+      "votes_up": 5,
+      "votes_down": 2,
+      "content": "Nice piece. Shipping took a little longer than I would have liked.",
+      "title": "Nice weight",
+      "created_at": "2025-10-23T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887515,
+      "user": {
+        "user_id": 700059,
+        "display_name": "Adaeze M.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55560,
+      "score": 3,
+      "votes_up": 2,
+      "votes_down": 1,
+      "content": "Really well made. The color is slightly warmer in person.",
+      "title": "Better than expected",
+      "created_at": "2025-12-10T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887515,
+      "user": {
+        "user_id": 700060,
+        "display_name": "Elena L.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55561,
+      "score": 4,
+      "votes_up": 9,
+      "votes_down": 3,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Better than expected",
+      "created_at": "2026-01-19T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887515,
+      "user": {
+        "user_id": 700061,
+        "display_name": "Sofia F.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55562,
+      "score": 4,
+      "votes_up": 6,
+      "votes_down": 2,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Beautiful color",
+      "created_at": "2026-08-01T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887516,
+      "user": {
+        "user_id": 700062,
+        "display_name": "Marcus N.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55563,
+      "score": 4,
+      "votes_up": 6,
+      "votes_down": 0,
+      "content": "Good quality for the price. No complaints.",
+      "title": "Nice weight",
+      "created_at": "2025-11-17T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887516,
+      "user": {
+        "user_id": 700063,
+        "display_name": "Priya H.",
+        "social_image": null
+      },
+      "deleted": false
+    },
+    {
+      "id": 55564,
+      "score": 4,
+      "votes_up": 8,
+      "votes_down": 0,
+      "content": "Second one I have bought. Holds up well after washing.",
+      "title": "Beautiful color",
+      "created_at": "2026-02-24T16:00:00Z",
+      "verified_buyer": true,
+      "sku": null,
+      "product_id": 887517,
+      "user": {
+        "user_id": 700064,
+        "display_name": "Nadia O.",
+        "social_image": null
+      },
+      "deleted": false
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "per_page": 200,
+    "total": 64
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "_delivery": {
+    "webhook_id": "b6f2c1de-4f77-4a1e-9a45-7c2f8a11d301",
+    "topic": "orders/updated",
+    "shop_domain": "harlowandfinch.com",
+    "api_version": "2025-07",
+    "triggered_at": "2026-08-10T16:33:00Z",
+    "received_at": "2026-08-10T16:34:00Z"
+  },
+  "payload": {
+    "id": 5501234500004,
+    "name": "#1203",
+    "email": "sofia.mendes@gmail.com",
+    "customer": {
+      "id": 6602345000008,
+      "email": "sofia.mendes@gmail.com"
+    },
+    "financial_status": "paid",
+    "fulfillment_status": "fulfilled",
+    "currency": "USD",
+    "total_price": "500.00",
+    "line_items": [
+      {
+        "id": 13301234500031,
+        "product_id": 7401234500027,
+        "variant_id": 42101234500052,
+        "title": "Wren Waffle Throw",
+        "variant_title": "Default Title",
+        "sku": "HF-WRENWAF",
+        "quantity": 2,
+        "price": "98.00"
+      },
+      {
+        "id": 13301234500032,
+        "product_id": 7401234500031,
+        "variant_id": 42101234500057,
+        "title": "Ellery Wool Runner",
+        "variant_title": "Default Title",
+        "sku": "HF-ELLERYW",
+        "quantity": 2,
+        "price": "88.00"
+      },
+      {
+        "id": 13301234500033,
+        "product_id": 7401234500002,
+        "variant_id": 42101234500009,
+        "title": "Ridgeline Flannel Shirt",
+        "variant_title": "XXL",
+        "sku": "HF-RFS-XXL",
+        "quantity": 1,
+        "price": "128.00"
+      }
+    ],
+    "created_at": "2026-08-06T16:00:00Z",
+    "updated_at": "2026-08-10T16:33:00Z",
+    "note": "Gift wrap requested",
+    "tags": "vip, gift"
+  }
+}

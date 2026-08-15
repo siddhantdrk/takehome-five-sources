@@ -1,0 +1,2892 @@
+{
+  "data": [
+    {
+      "type": "profile",
+      "id": "01J000000KVYPRF00000",
+      "attributes": {
+        "email": "imani.byrne@hey.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Byrne",
+        "created": "2024-06-16T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000001KVYPRF07919",
+      "attributes": {
+        "email": "elena.cardoso@gmail.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Cardoso",
+        "created": "2025-02-28T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000002KVYPRF15838",
+      "attributes": {
+        "email": "sofia.petrov@icloud.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Petrov",
+        "created": "2024-08-30T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000003KVYPRF23757",
+      "attributes": {
+        "email": "nadia.duarte@gmail.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Duarte",
+        "created": "2026-06-03T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000004KVYPRF31676",
+      "attributes": {
+        "email": "malik.barrow@gmail.com",
+        "phone_number": null,
+        "first_name": "Malik",
+        "last_name": "Barrow",
+        "created": "2024-10-04T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000005KVYPRF39595",
+      "attributes": {
+        "email": "yuki.petrov@icloud.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Petrov",
+        "created": "2026-02-03T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000006KVYPRF47514",
+      "attributes": {
+        "email": "tomas.petrov@gmail.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Petrov",
+        "created": "2025-02-21T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000007KVYPRF55433",
+      "attributes": {
+        "email": "marcus.nair@hey.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Nair",
+        "created": "2024-12-02T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000008KVYPRF63352",
+      "attributes": {
+        "email": "corey.barrow@hey.com",
+        "phone_number": null,
+        "first_name": "Corey",
+        "last_name": "Barrow",
+        "created": "2025-08-09T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000009KVYPRF71271",
+      "attributes": {
+        "email": "imani.whitfield@outlook.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Whitfield",
+        "created": "2024-09-21T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000010KVYPRF79190",
+      "attributes": {
+        "email": "sofia.mendes@icloud.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Mendes",
+        "created": "2024-09-25T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000011KVYPRF87109",
+      "attributes": {
+        "email": "lars.solberg50@icloud.com",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Solberg",
+        "created": "2026-02-23T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000012KVYPRF95028",
+      "attributes": {
+        "email": "talia.okafor@gmail.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Okafor",
+        "created": "2024-11-04T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000013KVYPRF02956",
+      "attributes": {
+        "email": "yuki.kowalski@gmail.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Kowalski",
+        "created": "2024-06-29T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000014KVYPRF10875",
+      "attributes": {
+        "email": "renee.ferreira29@gmail.com",
+        "phone_number": null,
+        "first_name": "Renee",
+        "last_name": "Ferreira",
+        "created": "2026-01-22T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000015KVYPRF18794",
+      "attributes": {
+        "email": "priya.nair@hey.com",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Nair",
+        "created": "2026-04-22T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000016KVYPRF26713",
+      "attributes": {
+        "email": "sofia.whitfield62@gmail.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Whitfield",
+        "created": "2025-10-16T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000017KVYPRF34632",
+      "attributes": {
+        "email": "beatrix.petrov64@icloud.com",
+        "phone_number": null,
+        "first_name": "Beatrix",
+        "last_name": "Petrov",
+        "created": "2025-10-07T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000018KVYPRF42551",
+      "attributes": {
+        "email": "devon.lindqvist@gmail.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Lindqvist",
+        "created": "2026-06-24T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000019KVYPRF50470",
+      "attributes": {
+        "email": "renee.nair@outlook.com",
+        "phone_number": null,
+        "first_name": "Renee",
+        "last_name": "Nair",
+        "created": "2026-03-05T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000020KVYPRF58389",
+      "attributes": {
+        "email": "yuki.nair@hey.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Nair",
+        "created": "2025-10-27T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000021KVYPRF66308",
+      "attributes": {
+        "email": "elena.okafor@icloud.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Okafor",
+        "created": "2026-04-22T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000022KVYPRF74227",
+      "attributes": {
+        "email": "talia.byrne3@gmail.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Byrne",
+        "created": "2024-12-23T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000023KVYPRF82146",
+      "attributes": {
+        "email": "tomas.osei@hey.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Osei",
+        "created": "2026-01-18T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000024KVYPRF90065",
+      "attributes": {
+        "email": "adaeze.vasquez@gmail.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Vasquez",
+        "created": "2026-03-30T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000025KVYPRF97984",
+      "attributes": {
+        "email": "rafael.byrne58@hey.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Byrne",
+        "created": "2025-10-04T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000026KVYPRF05912",
+      "attributes": {
+        "email": "sofia.mendes@gmail.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Mendes",
+        "created": "2024-09-13T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000027KVYPRF13831",
+      "attributes": {
+        "email": "adaeze.mendes@hey.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Mendes",
+        "created": "2025-12-21T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000028KVYPRF21750",
+      "attributes": {
+        "email": "talia.rennick@gmail.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Rennick",
+        "created": "2025-08-04T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000029KVYPRF29669",
+      "attributes": {
+        "email": "talia.ashby@hey.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Ashby",
+        "created": "2025-12-28T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000030KVYPRF37588",
+      "attributes": {
+        "email": "malik.kowalski@hey.com",
+        "phone_number": null,
+        "first_name": "Malik",
+        "last_name": "Kowalski",
+        "created": "2026-06-10T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000031KVYPRF45507",
+      "attributes": {
+        "email": "renee.okafor@outlook.com",
+        "phone_number": null,
+        "first_name": "Renee",
+        "last_name": "Okafor",
+        "created": "2024-12-26T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000032KVYPRF53426",
+      "attributes": {
+        "email": "talia.cardoso@outlook.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Cardoso",
+        "created": "2024-12-27T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000033KVYPRF61345",
+      "attributes": {
+        "email": "devon.barrow63@gmail.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Barrow",
+        "created": "2024-10-14T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000034KVYPRF69264",
+      "attributes": {
+        "email": "rafael.petrov@outlook.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Petrov",
+        "created": "2025-07-03T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000035KVYPRF77183",
+      "attributes": {
+        "email": "nadia.cardoso@hey.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Cardoso",
+        "created": "2025-04-09T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000036KVYPRF85102",
+      "attributes": {
+        "email": "callum.vasquez19@gmail.com",
+        "phone_number": null,
+        "first_name": "Callum",
+        "last_name": "Vasquez",
+        "created": "2025-04-15T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000037KVYPRF93021",
+      "attributes": {
+        "email": "lars.cardoso@gmail.com",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Cardoso",
+        "created": "2025-01-27T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000038KVYPRF00949",
+      "attributes": {
+        "email": "sofia.ashby@gmail.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Ashby",
+        "created": "2025-09-27T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000039KVYPRF08868",
+      "attributes": {
+        "email": "elena.petrov@gmail.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Petrov",
+        "created": "2024-12-08T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000040KVYPRF16787",
+      "attributes": {
+        "email": "hana.nair@hey.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Nair",
+        "created": "2025-01-16T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000041KVYPRF24706",
+      "attributes": {
+        "email": "owen.cardoso@outlook.com",
+        "phone_number": null,
+        "first_name": "Owen",
+        "last_name": "Cardoso",
+        "created": "2025-01-17T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000042KVYPRF32625",
+      "attributes": {
+        "email": "marcus.rennick@hey.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Rennick",
+        "created": "2024-06-13T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000043KVYPRF40544",
+      "attributes": {
+        "email": "sofia.petrov@outlook.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Petrov",
+        "created": "2025-05-14T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000044KVYPRF48463",
+      "attributes": {
+        "email": "callum.chen@gmail.com",
+        "phone_number": null,
+        "first_name": "Callum",
+        "last_name": "Chen",
+        "created": "2025-06-02T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000045KVYPRF56382",
+      "attributes": {
+        "email": "rafael.whitfield@icloud.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Whitfield",
+        "created": "2025-04-19T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000046KVYPRF64301",
+      "attributes": {
+        "email": "sarah.barrow@hey.com",
+        "phone_number": null,
+        "first_name": "Sarah",
+        "last_name": "Barrow",
+        "created": "2025-07-29T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000047KVYPRF72220",
+      "attributes": {
+        "email": "corey.lindqvist21@gmail.com",
+        "phone_number": null,
+        "first_name": "Corey",
+        "last_name": "Lindqvist",
+        "created": "2026-04-02T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000048KVYPRF80139",
+      "attributes": {
+        "email": "adaeze.nakamura@icloud.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Nakamura",
+        "created": "2025-04-02T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000049KVYPRF88058",
+      "attributes": {
+        "email": "rafael.lindqvist@icloud.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Lindqvist",
+        "created": "2025-11-14T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000050KVYPRF95977",
+      "attributes": {
+        "email": "adaeze.byrne@hey.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Byrne",
+        "created": "2025-09-21T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000051KVYPRF03905",
+      "attributes": {
+        "email": "hana.ashby@gmail.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Ashby",
+        "created": "2026-04-30T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000052KVYPRF11824",
+      "attributes": {
+        "email": "lars.duarte@gmail.com",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Duarte",
+        "created": "2025-08-24T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000053KVYPRF19743",
+      "attributes": {
+        "email": "ines.kowalski12@gmail.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Kowalski",
+        "created": "2025-11-02T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000054KVYPRF27662",
+      "attributes": {
+        "email": "renee.petrov@outlook.com",
+        "phone_number": null,
+        "first_name": "Renee",
+        "last_name": "Petrov",
+        "created": "2025-10-12T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000055KVYPRF35581",
+      "attributes": {
+        "email": "hana.solberg@hey.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Solberg",
+        "created": "2025-09-20T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000056KVYPRF43500",
+      "attributes": {
+        "email": "adaeze.mendes@hey.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Mendes",
+        "created": "2025-02-10T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000057KVYPRF51419",
+      "attributes": {
+        "email": "sofia.whitfield57@gmail.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Whitfield",
+        "created": "2025-12-03T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000058KVYPRF59338",
+      "attributes": {
+        "email": "talia.chen@hey.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Chen",
+        "created": "2025-04-16T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000059KVYPRF67257",
+      "attributes": {
+        "email": "adaeze.petrov6@gmail.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Petrov",
+        "created": "2026-06-02T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000060KVYPRF75176",
+      "attributes": {
+        "email": "owen.chen@gmail.com",
+        "phone_number": null,
+        "first_name": "Owen",
+        "last_name": "Chen",
+        "created": "2024-11-15T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000061KVYPRF83095",
+      "attributes": {
+        "email": "sofia.mendes@gmail.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Mendes",
+        "created": "2025-06-11T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000062KVYPRF91014",
+      "attributes": {
+        "email": "jonah.kowalski@hey.com",
+        "phone_number": null,
+        "first_name": "Jonah",
+        "last_name": "Kowalski",
+        "created": "2024-07-10T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000063KVYPRF98933",
+      "attributes": {
+        "email": "devon.lindqvist@gmail.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Lindqvist",
+        "created": "2024-06-11T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000064KVYPRF06861",
+      "attributes": {
+        "email": "yuki.barrow@icloud.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Barrow",
+        "created": "2026-02-21T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000065KVYPRF14780",
+      "attributes": {
+        "email": "elena.vasquez@icloud.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Vasquez",
+        "created": "2026-06-11T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000066KVYPRF22699",
+      "attributes": {
+        "email": "lars.okafor@hey.com",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Okafor",
+        "created": "2024-08-19T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000067KVYPRF30618",
+      "attributes": {
+        "email": "priya.kowalski@gmail.com",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Kowalski",
+        "created": "2024-09-27T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000068KVYPRF38537",
+      "attributes": {
+        "email": "ines.barrow61@outlook.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Barrow",
+        "created": "2025-07-25T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000069KVYPRF46456",
+      "attributes": {
+        "email": "yuki.whitfield87@hey.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Whitfield",
+        "created": "2025-04-17T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000070KVYPRF54375",
+      "attributes": {
+        "email": "imani.kowalski@icloud.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Kowalski",
+        "created": "2025-05-17T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000071KVYPRF62294",
+      "attributes": {
+        "email": "imani.cardoso@gmail.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Cardoso",
+        "created": "2025-06-18T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000072KVYPRF70213",
+      "attributes": {
+        "email": "malik.ferreira@outlook.com",
+        "phone_number": null,
+        "first_name": "Malik",
+        "last_name": "Ferreira",
+        "created": "2026-05-22T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000073KVYPRF78132",
+      "attributes": {
+        "email": "rafael.lindqvist13@icloud.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Lindqvist",
+        "created": "2026-02-27T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000074KVYPRF86051",
+      "attributes": {
+        "email": "devon.nair@gmail.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Nair",
+        "created": "2026-05-13T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000075KVYPRF93970",
+      "attributes": {
+        "email": "tomas.nakamura53@outlook.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Nakamura",
+        "created": "2024-12-01T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "checkout"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000076KVYPRF01898",
+      "attributes": {
+        "email": "talia.whitfield@gmail.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Whitfield",
+        "created": "2025-05-27T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000077KVYPRF09817",
+      "attributes": {
+        "email": "priya.cardoso@hey.com",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Cardoso",
+        "created": "2024-06-16T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000078KVYPRF17736",
+      "attributes": {
+        "email": "tomas.whitfield@outlook.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Whitfield",
+        "created": "2025-05-05T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000079KVYPRF25655",
+      "attributes": {
+        "email": "callum.nakamura@outlook.com",
+        "phone_number": null,
+        "first_name": "Callum",
+        "last_name": "Nakamura",
+        "created": "2025-03-15T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000080KVYPRF33574",
+      "attributes": {
+        "email": "marcus.ashby50@hey.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Ashby",
+        "created": "2025-12-21T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000081KVYPRF41493",
+      "attributes": {
+        "email": "rafael.rennick@gmail.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Rennick",
+        "created": "2024-08-25T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000082KVYPRF49412",
+      "attributes": {
+        "email": "imani.byrne@icloud.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Byrne",
+        "created": "2025-02-05T16:00:00Z",
+        "properties": {
+          "accepts_marketing": false,
+          "source": "api"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000083KVYPRF57331",
+      "attributes": {
+        "email": "yuki.nakamura@gmail.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Nakamura",
+        "created": "2024-11-09T16:00:00Z",
+        "properties": {
+          "accepts_marketing": true,
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000084KVYPRF65250",
+      "attributes": {
+        "email": "hana.halloran113@gmail.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Halloran",
+        "created": "2026-06-24T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000085KVYPRF73169",
+      "attributes": {
+        "email": "devon.barrow70@proton.me",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Barrow",
+        "created": "2026-04-26T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000086KVYPRF81088",
+      "attributes": {
+        "email": "nadia.petrov305@gmail.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Petrov",
+        "created": "2026-02-01T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000087KVYPRF89007",
+      "attributes": {
+        "email": "malik.solberg395@proton.me",
+        "phone_number": null,
+        "first_name": "Malik",
+        "last_name": "Solberg",
+        "created": "2026-03-14T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000088KVYPRF96926",
+      "attributes": {
+        "email": "beatrix.mendes289@yahoo.com",
+        "phone_number": null,
+        "first_name": "Beatrix",
+        "last_name": "Mendes",
+        "created": "2026-04-14T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000089KVYPRF04854",
+      "attributes": {
+        "email": "elena.osei309@gmail.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Osei",
+        "created": "2025-10-31T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000090KVYPRF12773",
+      "attributes": {
+        "email": "elena.okafor332@gmail.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Okafor",
+        "created": "2025-06-28T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000091KVYPRF20692",
+      "attributes": {
+        "email": "corey.halloran229@gmail.com",
+        "phone_number": null,
+        "first_name": "Corey",
+        "last_name": "Halloran",
+        "created": "2026-07-30T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000092KVYPRF28611",
+      "attributes": {
+        "email": "tomas.chen134@proton.me",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Chen",
+        "created": "2025-07-04T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000093KVYPRF36530",
+      "attributes": {
+        "email": "nadia.mendes169@yahoo.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Mendes",
+        "created": "2025-10-25T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000094KVYPRF44449",
+      "attributes": {
+        "email": "tomas.mendes13@gmail.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Mendes",
+        "created": "2025-05-09T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000095KVYPRF52368",
+      "attributes": {
+        "email": "sofia.nakamura25@yahoo.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Nakamura",
+        "created": "2025-08-23T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000096KVYPRF60287",
+      "attributes": {
+        "email": "devon.ashby166@gmail.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Ashby",
+        "created": "2025-04-23T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000097KVYPRF68206",
+      "attributes": {
+        "email": "priya.barrow156@yahoo.com",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Barrow",
+        "created": "2025-09-30T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000098KVYPRF76125",
+      "attributes": {
+        "email": "yuki.nair196@proton.me",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Nair",
+        "created": "2026-01-10T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000099KVYPRF84044",
+      "attributes": {
+        "email": "hana.vasquez379@yahoo.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Vasquez",
+        "created": "2025-09-18T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000100KVYPRF91963",
+      "attributes": {
+        "email": "beatrix.byrne148@yahoo.com",
+        "phone_number": null,
+        "first_name": "Beatrix",
+        "last_name": "Byrne",
+        "created": "2026-03-07T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000101KVYPRF99882",
+      "attributes": {
+        "email": "yuki.whitfield140@proton.me",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Whitfield",
+        "created": "2025-05-25T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000102KVYPRF07810",
+      "attributes": {
+        "email": "owen.mendes149@gmail.com",
+        "phone_number": null,
+        "first_name": "Owen",
+        "last_name": "Mendes",
+        "created": "2025-04-19T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000103KVYPRF15729",
+      "attributes": {
+        "email": "elena.duarte289@proton.me",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Duarte",
+        "created": "2026-05-31T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000104KVYPRF23648",
+      "attributes": {
+        "email": "lars.osei319@proton.me",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Osei",
+        "created": "2026-06-10T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000105KVYPRF31567",
+      "attributes": {
+        "email": "adaeze.lindqvist135@gmail.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Lindqvist",
+        "created": "2026-03-27T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000106KVYPRF39486",
+      "attributes": {
+        "email": "jonah.mendes400@gmail.com",
+        "phone_number": null,
+        "first_name": "Jonah",
+        "last_name": "Mendes",
+        "created": "2025-07-15T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000107KVYPRF47405",
+      "attributes": {
+        "email": "tomas.petrov149@gmail.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Petrov",
+        "created": "2025-11-07T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000108KVYPRF55324",
+      "attributes": {
+        "email": "marcus.kowalski306@yahoo.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Kowalski",
+        "created": "2026-02-11T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000109KVYPRF63243",
+      "attributes": {
+        "email": "yuki.rennick146@yahoo.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Rennick",
+        "created": "2025-08-29T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000110KVYPRF71162",
+      "attributes": {
+        "email": "ines.byrne364@gmail.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Byrne",
+        "created": "2025-12-21T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000111KVYPRF79081",
+      "attributes": {
+        "email": "sofia.byrne312@yahoo.com",
+        "phone_number": null,
+        "first_name": "Sofia",
+        "last_name": "Byrne",
+        "created": "2026-02-09T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000112KVYPRF87000",
+      "attributes": {
+        "email": "priya.byrne315@yahoo.com",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Byrne",
+        "created": "2025-07-12T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000113KVYPRF94919",
+      "attributes": {
+        "email": "sarah.cardoso98@yahoo.com",
+        "phone_number": null,
+        "first_name": "Sarah",
+        "last_name": "Cardoso",
+        "created": "2026-06-13T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000114KVYPRF02847",
+      "attributes": {
+        "email": "jonah.solberg167@gmail.com",
+        "phone_number": null,
+        "first_name": "Jonah",
+        "last_name": "Solberg",
+        "created": "2026-07-20T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000115KVYPRF10766",
+      "attributes": {
+        "email": "priya.kowalski282@yahoo.com",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Kowalski",
+        "created": "2026-06-01T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000116KVYPRF18685",
+      "attributes": {
+        "email": "nadia.petrov364@proton.me",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Petrov",
+        "created": "2026-06-23T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000117KVYPRF26604",
+      "attributes": {
+        "email": "lars.cardoso290@yahoo.com",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Cardoso",
+        "created": "2026-01-10T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000118KVYPRF34523",
+      "attributes": {
+        "email": "hana.osei227@proton.me",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Osei",
+        "created": "2026-06-08T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000119KVYPRF42442",
+      "attributes": {
+        "email": "marcus.barrow244@yahoo.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Barrow",
+        "created": "2026-05-28T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000120KVYPRF50361",
+      "attributes": {
+        "email": "elena.osei145@proton.me",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Osei",
+        "created": "2026-03-28T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000121KVYPRF58280",
+      "attributes": {
+        "email": "beatrix.mendes139@yahoo.com",
+        "phone_number": null,
+        "first_name": "Beatrix",
+        "last_name": "Mendes",
+        "created": "2026-03-27T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000122KVYPRF66199",
+      "attributes": {
+        "email": "tomas.osei222@gmail.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Osei",
+        "created": "2025-11-19T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000123KVYPRF74118",
+      "attributes": {
+        "email": "talia.okafor306@gmail.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Okafor",
+        "created": "2025-10-09T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000124KVYPRF82037",
+      "attributes": {
+        "email": "malik.chen86@yahoo.com",
+        "phone_number": null,
+        "first_name": "Malik",
+        "last_name": "Chen",
+        "created": "2026-07-12T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000125KVYPRF89956",
+      "attributes": {
+        "email": "yuki.petrov23@yahoo.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Petrov",
+        "created": "2025-04-12T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000126KVYPRF97875",
+      "attributes": {
+        "email": "renee.rennick338@gmail.com",
+        "phone_number": null,
+        "first_name": "Renee",
+        "last_name": "Rennick",
+        "created": "2026-03-25T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000127KVYPRF05803",
+      "attributes": {
+        "email": "elena.duarte386@proton.me",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Duarte",
+        "created": "2025-04-21T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000128KVYPRF13722",
+      "attributes": {
+        "email": "nadia.nakamura335@gmail.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Nakamura",
+        "created": "2026-04-15T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000129KVYPRF21641",
+      "attributes": {
+        "email": "rafael.kowalski202@yahoo.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Kowalski",
+        "created": "2026-06-18T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000130KVYPRF29560",
+      "attributes": {
+        "email": "tomas.ashby326@gmail.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Ashby",
+        "created": "2025-06-04T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000131KVYPRF37479",
+      "attributes": {
+        "email": "yuki.duarte15@gmail.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Duarte",
+        "created": "2026-03-12T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000132KVYPRF45398",
+      "attributes": {
+        "email": "grant.vasquez159@gmail.com",
+        "phone_number": null,
+        "first_name": "Grant",
+        "last_name": "Vasquez",
+        "created": "2025-12-07T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000133KVYPRF53317",
+      "attributes": {
+        "email": "elena.ashby121@yahoo.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Ashby",
+        "created": "2025-07-20T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000134KVYPRF61236",
+      "attributes": {
+        "email": "hana.byrne260@yahoo.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Byrne",
+        "created": "2026-06-16T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000135KVYPRF69155",
+      "attributes": {
+        "email": "imani.halloran247@gmail.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Halloran",
+        "created": "2025-09-23T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000136KVYPRF77074",
+      "attributes": {
+        "email": "hana.whitfield78@gmail.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Whitfield",
+        "created": "2026-01-17T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000137KVYPRF84993",
+      "attributes": {
+        "email": "devon.barrow235@yahoo.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Barrow",
+        "created": "2026-05-22T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000138KVYPRF92912",
+      "attributes": {
+        "email": "adaeze.chen274@gmail.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Chen",
+        "created": "2025-06-07T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000139KVYPRF00840",
+      "attributes": {
+        "email": "rafael.mendes17@proton.me",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Mendes",
+        "created": "2025-12-24T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000140KVYPRF08759",
+      "attributes": {
+        "email": "adaeze.nair347@proton.me",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Nair",
+        "created": "2026-05-28T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000141KVYPRF16678",
+      "attributes": {
+        "email": "jonah.okafor195@gmail.com",
+        "phone_number": null,
+        "first_name": "Jonah",
+        "last_name": "Okafor",
+        "created": "2025-06-29T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000142KVYPRF24597",
+      "attributes": {
+        "email": "lars.vasquez124@gmail.com",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Vasquez",
+        "created": "2026-02-12T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000143KVYPRF32516",
+      "attributes": {
+        "email": "tomas.mendes224@proton.me",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Mendes",
+        "created": "2025-07-09T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000144KVYPRF40435",
+      "attributes": {
+        "email": "lars.nakamura292@proton.me",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Nakamura",
+        "created": "2026-08-06T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000145KVYPRF48354",
+      "attributes": {
+        "email": "sarah.ashby100@proton.me",
+        "phone_number": null,
+        "first_name": "Sarah",
+        "last_name": "Ashby",
+        "created": "2025-08-21T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000146KVYPRF56273",
+      "attributes": {
+        "email": "jonah.solberg142@yahoo.com",
+        "phone_number": null,
+        "first_name": "Jonah",
+        "last_name": "Solberg",
+        "created": "2025-07-06T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000147KVYPRF64192",
+      "attributes": {
+        "email": "nadia.rennick308@yahoo.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Rennick",
+        "created": "2025-07-29T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000148KVYPRF72111",
+      "attributes": {
+        "email": "yuki.duarte303@gmail.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Duarte",
+        "created": "2025-06-01T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000149KVYPRF80030",
+      "attributes": {
+        "email": "sarah.ashby378@yahoo.com",
+        "phone_number": null,
+        "first_name": "Sarah",
+        "last_name": "Ashby",
+        "created": "2026-05-06T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000150KVYPRF87949",
+      "attributes": {
+        "email": "priya.nair226@proton.me",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Nair",
+        "created": "2025-09-25T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000151KVYPRF95868",
+      "attributes": {
+        "email": "lars.ferreira203@yahoo.com",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Ferreira",
+        "created": "2025-05-18T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000152KVYPRF03796",
+      "attributes": {
+        "email": "talia.byrne37@gmail.com",
+        "phone_number": null,
+        "first_name": "Talia",
+        "last_name": "Byrne",
+        "created": "2026-01-18T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000153KVYPRF11715",
+      "attributes": {
+        "email": "malik.nair113@gmail.com",
+        "phone_number": null,
+        "first_name": "Malik",
+        "last_name": "Nair",
+        "created": "2025-10-11T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000154KVYPRF19634",
+      "attributes": {
+        "email": "hana.kowalski16@gmail.com",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Kowalski",
+        "created": "2025-04-03T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000155KVYPRF27553",
+      "attributes": {
+        "email": "marcus.osei306@yahoo.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Osei",
+        "created": "2026-02-04T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000156KVYPRF35472",
+      "attributes": {
+        "email": "corey.okafor52@proton.me",
+        "phone_number": null,
+        "first_name": "Corey",
+        "last_name": "Okafor",
+        "created": "2026-05-30T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000157KVYPRF43391",
+      "attributes": {
+        "email": "ines.kowalski160@gmail.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Kowalski",
+        "created": "2026-03-08T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000158KVYPRF51310",
+      "attributes": {
+        "email": "devon.mendes195@yahoo.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Mendes",
+        "created": "2025-12-12T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000159KVYPRF59229",
+      "attributes": {
+        "email": "sarah.ferreira311@proton.me",
+        "phone_number": null,
+        "first_name": "Sarah",
+        "last_name": "Ferreira",
+        "created": "2026-02-05T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000160KVYPRF67148",
+      "attributes": {
+        "email": "imani.duarte335@gmail.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Duarte",
+        "created": "2025-12-03T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000161KVYPRF75067",
+      "attributes": {
+        "email": "marcus.kowalski323@gmail.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Kowalski",
+        "created": "2026-04-22T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000162KVYPRF82986",
+      "attributes": {
+        "email": "marcus.chen261@gmail.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Chen",
+        "created": "2026-07-25T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000163KVYPRF90905",
+      "attributes": {
+        "email": "grant.osei304@proton.me",
+        "phone_number": null,
+        "first_name": "Grant",
+        "last_name": "Osei",
+        "created": "2026-05-05T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000164KVYPRF98824",
+      "attributes": {
+        "email": "jonah.petrov327@gmail.com",
+        "phone_number": null,
+        "first_name": "Jonah",
+        "last_name": "Petrov",
+        "created": "2026-02-12T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000165KVYPRF06752",
+      "attributes": {
+        "email": "corey.duarte385@gmail.com",
+        "phone_number": null,
+        "first_name": "Corey",
+        "last_name": "Duarte",
+        "created": "2026-04-15T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000166KVYPRF14671",
+      "attributes": {
+        "email": "devon.cardoso65@gmail.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Cardoso",
+        "created": "2025-11-17T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000167KVYPRF22590",
+      "attributes": {
+        "email": "beatrix.vasquez271@proton.me",
+        "phone_number": null,
+        "first_name": "Beatrix",
+        "last_name": "Vasquez",
+        "created": "2026-01-01T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000168KVYPRF30509",
+      "attributes": {
+        "email": "elena.nair116@proton.me",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Nair",
+        "created": "2025-07-05T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000169KVYPRF38428",
+      "attributes": {
+        "email": "priya.nakamura30@yahoo.com",
+        "phone_number": null,
+        "first_name": "Priya",
+        "last_name": "Nakamura",
+        "created": "2026-08-04T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000170KVYPRF46347",
+      "attributes": {
+        "email": "callum.halloran85@proton.me",
+        "phone_number": null,
+        "first_name": "Callum",
+        "last_name": "Halloran",
+        "created": "2025-12-05T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000171KVYPRF54266",
+      "attributes": {
+        "email": "imani.whitfield330@yahoo.com",
+        "phone_number": null,
+        "first_name": "Imani",
+        "last_name": "Whitfield",
+        "created": "2026-03-27T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000172KVYPRF62185",
+      "attributes": {
+        "email": "nadia.chen6@yahoo.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Chen",
+        "created": "2026-02-12T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000173KVYPRF70104",
+      "attributes": {
+        "email": "devon.whitfield244@proton.me",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Whitfield",
+        "created": "2025-09-29T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000174KVYPRF78023",
+      "attributes": {
+        "email": "corey.rennick287@gmail.com",
+        "phone_number": null,
+        "first_name": "Corey",
+        "last_name": "Rennick",
+        "created": "2025-11-22T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000175KVYPRF85942",
+      "attributes": {
+        "email": "hana.chen263@proton.me",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Chen",
+        "created": "2026-06-27T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000176KVYPRF93861",
+      "attributes": {
+        "email": "ines.osei395@gmail.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Osei",
+        "created": "2025-06-07T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000177KVYPRF01789",
+      "attributes": {
+        "email": "grant.solberg312@proton.me",
+        "phone_number": null,
+        "first_name": "Grant",
+        "last_name": "Solberg",
+        "created": "2025-06-19T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000178KVYPRF09708",
+      "attributes": {
+        "email": "nadia.okafor160@yahoo.com",
+        "phone_number": null,
+        "first_name": "Nadia",
+        "last_name": "Okafor",
+        "created": "2025-11-27T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000179KVYPRF17627",
+      "attributes": {
+        "email": "lars.barrow232@proton.me",
+        "phone_number": null,
+        "first_name": "Lars",
+        "last_name": "Barrow",
+        "created": "2026-01-01T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000180KVYPRF25546",
+      "attributes": {
+        "email": "hana.rennick337@proton.me",
+        "phone_number": null,
+        "first_name": "Hana",
+        "last_name": "Rennick",
+        "created": "2026-07-25T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000181KVYPRF33465",
+      "attributes": {
+        "email": "owen.duarte280@proton.me",
+        "phone_number": null,
+        "first_name": "Owen",
+        "last_name": "Duarte",
+        "created": "2025-07-28T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000182KVYPRF41384",
+      "attributes": {
+        "email": "tomas.okafor238@gmail.com",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Okafor",
+        "created": "2025-05-19T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000183KVYPRF49303",
+      "attributes": {
+        "email": "malik.chen188@yahoo.com",
+        "phone_number": null,
+        "first_name": "Malik",
+        "last_name": "Chen",
+        "created": "2026-05-20T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000184KVYPRF57222",
+      "attributes": {
+        "email": "ines.petrov296@yahoo.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Petrov",
+        "created": "2026-06-12T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000185KVYPRF65141",
+      "attributes": {
+        "email": "corey.lindqvist15@gmail.com",
+        "phone_number": null,
+        "first_name": "Corey",
+        "last_name": "Lindqvist",
+        "created": "2026-07-21T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000186KVYPRF73060",
+      "attributes": {
+        "email": "ines.ashby98@gmail.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Ashby",
+        "created": "2025-06-01T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000187KVYPRF80979",
+      "attributes": {
+        "email": "elena.ashby399@proton.me",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Ashby",
+        "created": "2026-01-09T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000188KVYPRF88898",
+      "attributes": {
+        "email": "yuki.barrow96@gmail.com",
+        "phone_number": null,
+        "first_name": "Yuki",
+        "last_name": "Barrow",
+        "created": "2025-12-18T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000189KVYPRF96817",
+      "attributes": {
+        "email": "adaeze.cardoso8@yahoo.com",
+        "phone_number": null,
+        "first_name": "Adaeze",
+        "last_name": "Cardoso",
+        "created": "2025-07-07T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000190KVYPRF04745",
+      "attributes": {
+        "email": "sarah.okafor338@proton.me",
+        "phone_number": null,
+        "first_name": "Sarah",
+        "last_name": "Okafor",
+        "created": "2025-05-27T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000191KVYPRF12664",
+      "attributes": {
+        "email": "sarah.solberg45@proton.me",
+        "phone_number": null,
+        "first_name": "Sarah",
+        "last_name": "Solberg",
+        "created": "2025-03-30T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000192KVYPRF20583",
+      "attributes": {
+        "email": "rafael.lindqvist216@proton.me",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Lindqvist",
+        "created": "2026-05-22T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000193KVYPRF28502",
+      "attributes": {
+        "email": "ines.petrov204@gmail.com",
+        "phone_number": null,
+        "first_name": "Ines",
+        "last_name": "Petrov",
+        "created": "2026-07-12T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000194KVYPRF36421",
+      "attributes": {
+        "email": "devon.whitfield157@gmail.com",
+        "phone_number": null,
+        "first_name": "Devon",
+        "last_name": "Whitfield",
+        "created": "2025-04-18T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000195KVYPRF44340",
+      "attributes": {
+        "email": "tomas.kowalski375@proton.me",
+        "phone_number": null,
+        "first_name": "Tomas",
+        "last_name": "Kowalski",
+        "created": "2026-03-28T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000196KVYPRF52259",
+      "attributes": {
+        "email": "rafael.byrne195@yahoo.com",
+        "phone_number": null,
+        "first_name": "Rafael",
+        "last_name": "Byrne",
+        "created": "2025-10-15T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000197KVYPRF60178",
+      "attributes": {
+        "email": "elena.okafor240@gmail.com",
+        "phone_number": null,
+        "first_name": "Elena",
+        "last_name": "Okafor",
+        "created": "2026-05-29T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000198KVYPRF68097",
+      "attributes": {
+        "email": "marcus.duarte342@gmail.com",
+        "phone_number": null,
+        "first_name": "Marcus",
+        "last_name": "Duarte",
+        "created": "2026-01-04T16:00:00Z",
+        "properties": {
+          "source": "import"
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "id": "01J000199KVYPRF76016",
+      "attributes": {
+        "email": "renee.kowalski333@gmail.com",
+        "phone_number": null,
+        "first_name": "Renee",
+        "last_name": "Kowalski",
+        "created": "2026-06-28T16:00:00Z",
+        "properties": {
+          "source": "popup"
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": "https://a.klaviyo.com/api/profiles/",
+    "next": null
+  }
+}

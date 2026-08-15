@@ -1,0 +1,14 @@
+{
+  "name": "kinect-takehome-five-sources",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kinect take-home: five sources, one truth",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "answer": "node bin/answer.js",
+    "answer:json": "node bin/answer.js --json"
+  }
+}

@@ -1,0 +1,844 @@
+{
+  "inventory_levels": [
+    {
+      "inventory_item_id": 44201234500001,
+      "location_id": 66100001,
+      "available": 0,
+      "updated_at": "2026-08-12T10:43:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500001,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T12:54:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500002,
+      "location_id": 66100001,
+      "available": 12,
+      "updated_at": "2026-08-12T12:34:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500002,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T10:40:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500003,
+      "location_id": 66100001,
+      "available": 6,
+      "updated_at": "2026-08-12T09:53:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500003,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T13:36:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500004,
+      "location_id": 66100001,
+      "available": 4,
+      "updated_at": "2026-08-12T11:44:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500004,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T13:25:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500005,
+      "location_id": 66100001,
+      "available": 11,
+      "updated_at": "2026-08-12T15:15:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500005,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T14:40:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500006,
+      "location_id": 66100001,
+      "available": 18,
+      "updated_at": "2026-08-12T11:00:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500006,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T15:21:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500007,
+      "location_id": 66100001,
+      "available": 22,
+      "updated_at": "2026-08-12T11:48:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500007,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T15:39:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500008,
+      "location_id": 66100001,
+      "available": 9,
+      "updated_at": "2026-08-12T13:08:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500008,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T12:17:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500009,
+      "location_id": 66100001,
+      "available": 3,
+      "updated_at": "2026-08-12T11:07:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500009,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T13:17:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500010,
+      "location_id": 66100001,
+      "available": 6,
+      "updated_at": "2026-08-12T12:46:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500010,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T11:20:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500011,
+      "location_id": 66100001,
+      "available": 14,
+      "updated_at": "2026-08-12T11:58:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500011,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T15:27:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500012,
+      "location_id": 66100001,
+      "available": 10,
+      "updated_at": "2026-08-12T12:24:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500012,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T15:27:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500013,
+      "location_id": 66100001,
+      "available": 5,
+      "updated_at": "2026-08-12T12:51:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500013,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T15:10:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500014,
+      "location_id": 66100001,
+      "available": 8,
+      "updated_at": "2026-08-12T13:06:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500014,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T09:59:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500015,
+      "location_id": 66100001,
+      "available": 15,
+      "updated_at": "2026-08-12T15:10:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500015,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T09:36:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500016,
+      "location_id": 66100001,
+      "available": 5,
+      "updated_at": "2026-08-12T10:03:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500016,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T15:24:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500017,
+      "location_id": 66100001,
+      "available": 41,
+      "updated_at": "2026-08-12T10:11:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500017,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T14:52:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500018,
+      "location_id": 66100001,
+      "available": 27,
+      "updated_at": "2026-08-12T11:19:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500018,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T11:52:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500019,
+      "location_id": 66100001,
+      "available": 63,
+      "updated_at": "2026-08-12T13:04:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500019,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T14:46:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500020,
+      "location_id": 66100001,
+      "available": 0,
+      "updated_at": "2026-08-12T14:37:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500020,
+      "location_id": 66100002,
+      "available": 6,
+      "updated_at": "2026-08-12T15:26:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500021,
+      "location_id": 66100001,
+      "available": 7,
+      "updated_at": "2026-08-12T11:27:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500021,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T10:24:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500022,
+      "location_id": 66100001,
+      "available": 13,
+      "updated_at": "2026-08-12T09:38:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500022,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T10:54:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500023,
+      "location_id": 66100001,
+      "available": 9,
+      "updated_at": "2026-08-12T10:31:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500023,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T13:48:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500024,
+      "location_id": 66100001,
+      "available": 4,
+      "updated_at": "2026-08-12T10:01:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500024,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T10:05:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500025,
+      "location_id": 66100001,
+      "available": 21,
+      "updated_at": "2026-08-12T15:41:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500025,
+      "location_id": 66100002,
+      "available": 6,
+      "updated_at": "2026-08-12T10:33:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500026,
+      "location_id": 66100001,
+      "available": 11,
+      "updated_at": "2026-08-12T11:20:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500026,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T13:49:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500027,
+      "location_id": 66100001,
+      "available": 16,
+      "updated_at": "2026-08-12T13:49:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500027,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T12:06:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500028,
+      "location_id": 66100001,
+      "available": 24,
+      "updated_at": "2026-08-12T15:38:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500028,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T12:50:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500029,
+      "location_id": 66100001,
+      "available": 18,
+      "updated_at": "2026-08-12T15:21:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500029,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T13:33:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500030,
+      "location_id": 66100001,
+      "available": 17,
+      "updated_at": "2026-08-12T10:22:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500030,
+      "location_id": 66100002,
+      "available": 6,
+      "updated_at": "2026-08-12T11:28:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500031,
+      "location_id": 66100001,
+      "available": 2,
+      "updated_at": "2026-08-12T13:25:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500031,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T15:14:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500032,
+      "location_id": 66100001,
+      "available": 27,
+      "updated_at": "2026-08-12T15:08:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500032,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T11:57:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500033,
+      "location_id": 66100001,
+      "available": 16,
+      "updated_at": "2026-08-12T09:42:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500033,
+      "location_id": 66100002,
+      "available": 6,
+      "updated_at": "2026-08-12T11:44:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500034,
+      "location_id": 66100001,
+      "available": 8,
+      "updated_at": "2026-08-12T12:48:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500034,
+      "location_id": 66100002,
+      "available": 6,
+      "updated_at": "2026-08-12T13:20:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500035,
+      "location_id": 66100001,
+      "available": 4,
+      "updated_at": "2026-08-12T15:58:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500035,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T12:44:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500036,
+      "location_id": 66100001,
+      "available": 16,
+      "updated_at": "2026-08-12T14:06:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500036,
+      "location_id": 66100002,
+      "available": 6,
+      "updated_at": "2026-08-12T09:25:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500037,
+      "location_id": 66100001,
+      "available": 37,
+      "updated_at": "2026-08-12T14:01:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500037,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T13:14:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500038,
+      "location_id": 66100001,
+      "available": 21,
+      "updated_at": "2026-08-12T14:39:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500038,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T11:03:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500039,
+      "location_id": 66100001,
+      "available": 11,
+      "updated_at": "2026-08-12T13:14:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500039,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T12:21:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500040,
+      "location_id": 66100001,
+      "available": 20,
+      "updated_at": "2026-08-12T13:18:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500040,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T09:47:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500041,
+      "location_id": 66100001,
+      "available": 14,
+      "updated_at": "2026-08-12T15:09:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500041,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T15:58:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500042,
+      "location_id": 66100001,
+      "available": 37,
+      "updated_at": "2026-08-12T15:13:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500042,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T12:27:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500043,
+      "location_id": 66100001,
+      "available": 4,
+      "updated_at": "2026-08-12T14:55:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500043,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T09:51:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500044,
+      "location_id": 66100001,
+      "available": 6,
+      "updated_at": "2026-08-12T15:30:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500044,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T12:44:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500045,
+      "location_id": 66100001,
+      "available": 38,
+      "updated_at": "2026-08-12T09:39:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500045,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T14:35:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500046,
+      "location_id": 66100001,
+      "available": 5,
+      "updated_at": "2026-08-12T15:56:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500046,
+      "location_id": 66100002,
+      "available": 4,
+      "updated_at": "2026-08-12T15:16:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500047,
+      "location_id": 66100001,
+      "available": 38,
+      "updated_at": "2026-08-12T15:01:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500047,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T10:12:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500048,
+      "location_id": 66100001,
+      "available": 34,
+      "updated_at": "2026-08-12T13:34:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500048,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T10:41:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500049,
+      "location_id": 66100001,
+      "available": 10,
+      "updated_at": "2026-08-12T10:25:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500049,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T15:07:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500050,
+      "location_id": 66100001,
+      "available": 18,
+      "updated_at": "2026-08-12T12:56:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500050,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T12:41:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500051,
+      "location_id": 66100001,
+      "available": 28,
+      "updated_at": "2026-08-12T13:20:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500051,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T13:08:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500052,
+      "location_id": 66100001,
+      "available": 20,
+      "updated_at": "2026-08-12T10:36:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500052,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T11:30:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500053,
+      "location_id": 66100001,
+      "available": 27,
+      "updated_at": "2026-08-12T09:42:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500053,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T15:47:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500054,
+      "location_id": 66100001,
+      "available": 7,
+      "updated_at": "2026-08-12T13:25:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500054,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T13:43:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500055,
+      "location_id": 66100001,
+      "available": 6,
+      "updated_at": "2026-08-12T15:48:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500055,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T14:58:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500056,
+      "location_id": 66100001,
+      "available": 35,
+      "updated_at": "2026-08-12T15:52:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500056,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T11:56:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500057,
+      "location_id": 66100001,
+      "available": 4,
+      "updated_at": "2026-08-12T15:44:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500057,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T11:03:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500058,
+      "location_id": 66100001,
+      "available": 25,
+      "updated_at": "2026-08-12T10:53:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500058,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T12:25:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500059,
+      "location_id": 66100001,
+      "available": 7,
+      "updated_at": "2026-08-12T12:41:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500059,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T11:15:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500060,
+      "location_id": 66100001,
+      "available": 0,
+      "updated_at": "2026-08-12T14:32:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500060,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T13:50:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500061,
+      "location_id": 66100001,
+      "available": 16,
+      "updated_at": "2026-08-12T10:45:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500061,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T13:30:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500062,
+      "location_id": 66100001,
+      "available": 33,
+      "updated_at": "2026-08-12T15:17:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500062,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T11:43:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500063,
+      "location_id": 66100001,
+      "available": 29,
+      "updated_at": "2026-08-12T14:26:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500063,
+      "location_id": 66100002,
+      "available": 5,
+      "updated_at": "2026-08-12T12:49:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500064,
+      "location_id": 66100001,
+      "available": 28,
+      "updated_at": "2026-08-12T15:52:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500064,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T12:25:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500065,
+      "location_id": 66100001,
+      "available": 4,
+      "updated_at": "2026-08-12T10:22:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500065,
+      "location_id": 66100002,
+      "available": 3,
+      "updated_at": "2026-08-12T14:57:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500066,
+      "location_id": 66100001,
+      "available": 37,
+      "updated_at": "2026-08-12T10:28:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500066,
+      "location_id": 66100002,
+      "available": 6,
+      "updated_at": "2026-08-12T12:53:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500067,
+      "location_id": 66100001,
+      "available": 30,
+      "updated_at": "2026-08-12T14:38:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500067,
+      "location_id": 66100002,
+      "available": 1,
+      "updated_at": "2026-08-12T11:10:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500068,
+      "location_id": 66100001,
+      "available": 22,
+      "updated_at": "2026-08-12T12:32:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500068,
+      "location_id": 66100002,
+      "available": 0,
+      "updated_at": "2026-08-12T12:33:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500069,
+      "location_id": 66100001,
+      "available": 15,
+      "updated_at": "2026-08-12T11:02:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500069,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T11:30:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500070,
+      "location_id": 66100001,
+      "available": 18,
+      "updated_at": "2026-08-12T13:06:00Z"
+    },
+    {
+      "inventory_item_id": 44201234500070,
+      "location_id": 66100002,
+      "available": 2,
+      "updated_at": "2026-08-12T11:24:00Z"
+    }
+  ]
+}

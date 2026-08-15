@@ -1,0 +1,2815 @@
+{
+  "products": [
+    {
+      "id": 7401234500001,
+      "title": "Marlow Waffle Throw",
+      "handle": "marlow-waffle-throw",
+      "body_html": "<p>Garment-washed cotton waffle throw, 50x70. Gets softer with every wash.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Pillows & Throws",
+      "status": "active",
+      "tags": "home, throws, cotton, best-seller",
+      "created_at": "2025-03-10T16:00:00Z",
+      "updated_at": "2026-07-10T16:00:00Z",
+      "published_at": "2025-03-11T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Charcoal",
+            "Oatmeal",
+            "Sage"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500001,
+          "product_id": 7401234500001,
+          "title": "Charcoal",
+          "option1": "Charcoal",
+          "option2": null,
+          "sku": "HF-MWT-CHR",
+          "price": "148.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500001,
+          "inventory_quantity": 4,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-03-10T16:00:00Z",
+          "updated_at": "2026-07-28T16:00:00Z"
+        },
+        {
+          "id": 42101234500002,
+          "product_id": 7401234500001,
+          "title": "Oatmeal",
+          "option1": "Oatmeal",
+          "option2": null,
+          "sku": "HF-MWT-OAT",
+          "price": "148.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500002,
+          "inventory_quantity": 14,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-03-10T16:00:00Z",
+          "updated_at": "2026-08-11T16:00:00Z"
+        },
+        {
+          "id": 42101234500003,
+          "product_id": 7401234500001,
+          "title": "Sage",
+          "option1": "Sage",
+          "option2": null,
+          "sku": "HF-MWT-SAG",
+          "price": "148.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500003,
+          "inventory_quantity": 6,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-03-10T16:00:00Z",
+          "updated_at": "2026-07-14T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500001,
+          "product_id": 7401234500001,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/marlow-waffle-throw.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Marlow Waffle Throw"
+        }
+      ]
+    },
+    {
+      "id": 7401234500002,
+      "title": "Ridgeline Flannel Shirt",
+      "handle": "ridgeline-flannel-shirt",
+      "body_html": "<p>Brushed cotton flannel in a relaxed cut. Horn buttons, double-needle seams.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "apparel, shirts, flannel, cotton",
+      "created_at": "2025-07-28T16:00:00Z",
+      "updated_at": "2026-07-24T16:00:00Z",
+      "published_at": "2025-07-29T16:00:00Z",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500004,
+          "product_id": 7401234500002,
+          "title": "XS",
+          "option1": "XS",
+          "option2": null,
+          "sku": "HF-RFS-XS",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500004,
+          "inventory_quantity": 9,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-28T16:00:00Z",
+          "updated_at": "2026-07-17T16:00:00Z"
+        },
+        {
+          "id": 42101234500005,
+          "product_id": 7401234500002,
+          "title": "S",
+          "option1": "S",
+          "option2": null,
+          "sku": "HF-RFS-S",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500005,
+          "inventory_quantity": 13,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-28T16:00:00Z",
+          "updated_at": "2026-07-24T16:00:00Z"
+        },
+        {
+          "id": 42101234500006,
+          "product_id": 7401234500002,
+          "title": "M",
+          "option1": "M",
+          "option2": null,
+          "sku": "HF-RFS-M",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500006,
+          "inventory_quantity": 18,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-28T16:00:00Z",
+          "updated_at": "2026-07-21T16:00:00Z"
+        },
+        {
+          "id": 42101234500007,
+          "product_id": 7401234500002,
+          "title": "L",
+          "option1": "L",
+          "option2": null,
+          "sku": "HF-RFS-L",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 4,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500007,
+          "inventory_quantity": 25,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-28T16:00:00Z",
+          "updated_at": "2026-08-06T16:00:00Z"
+        },
+        {
+          "id": 42101234500008,
+          "product_id": 7401234500002,
+          "title": "XL",
+          "option1": "XL",
+          "option2": null,
+          "sku": "HF-RFS-XL",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 5,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500008,
+          "inventory_quantity": 12,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-28T16:00:00Z",
+          "updated_at": "2026-08-01T16:00:00Z"
+        },
+        {
+          "id": 42101234500009,
+          "product_id": 7401234500002,
+          "title": "XXL",
+          "option1": "XXL",
+          "option2": null,
+          "sku": "HF-RFS-XXL",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 6,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500009,
+          "inventory_quantity": 8,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-28T16:00:00Z",
+          "updated_at": "2026-08-11T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500002,
+          "product_id": 7401234500002,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/ridgeline-flannel-shirt.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Ridgeline Flannel Shirt"
+        }
+      ]
+    },
+    {
+      "id": 7401234500003,
+      "title": "Ridgeline Flannel Shirt Jacket",
+      "handle": "ridgeline-flannel-shirt-jacket",
+      "body_html": "<p>Heavyweight flannel overshirt with a quilted lining and snap placket.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Outerwear",
+      "status": "active",
+      "tags": "apparel, outerwear, flannel",
+      "created_at": "2025-10-16T16:00:00Z",
+      "updated_at": "2026-07-22T16:00:00Z",
+      "published_at": "2025-10-17T16:00:00Z",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500010,
+          "product_id": 7401234500003,
+          "title": "S",
+          "option1": "S",
+          "option2": null,
+          "sku": "HF-RFSJ-S",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500010,
+          "inventory_quantity": 11,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-10-16T16:00:00Z",
+          "updated_at": "2026-07-23T16:00:00Z"
+        },
+        {
+          "id": 42101234500011,
+          "product_id": 7401234500003,
+          "title": "M",
+          "option1": "M",
+          "option2": null,
+          "sku": "HF-RFSJ-M",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500011,
+          "inventory_quantity": 17,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-10-16T16:00:00Z",
+          "updated_at": "2026-07-22T16:00:00Z"
+        },
+        {
+          "id": 42101234500012,
+          "product_id": 7401234500003,
+          "title": "L",
+          "option1": "L",
+          "option2": null,
+          "sku": "HF-RFSJ-L",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500012,
+          "inventory_quantity": 10,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-10-16T16:00:00Z",
+          "updated_at": "2026-07-30T16:00:00Z"
+        },
+        {
+          "id": 42101234500013,
+          "product_id": 7401234500003,
+          "title": "XL",
+          "option1": "XL",
+          "option2": null,
+          "sku": "HF-RFSJ-XL",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 4,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500013,
+          "inventory_quantity": 9,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-10-16T16:00:00Z",
+          "updated_at": "2026-07-29T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500003,
+          "product_id": 7401234500003,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/ridgeline-flannel-shirt-jacket.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Ridgeline Flannel Shirt Jacket"
+        }
+      ]
+    },
+    {
+      "id": 7401234500004,
+      "title": "Aubrey Linen Duvet Cover",
+      "handle": "aubrey-linen-duvet-cover",
+      "body_html": "<p>Stonewashed European flax linen. Button closure, interior ties.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "active",
+      "tags": "bedding, linen, duvet",
+      "created_at": "2024-12-10T16:00:00Z",
+      "updated_at": "2026-07-05T16:00:00Z",
+      "published_at": "2024-12-11T16:00:00Z",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "Twin",
+            "Queen",
+            "King"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500014,
+          "product_id": 7401234500004,
+          "title": "Twin",
+          "option1": "Twin",
+          "option2": null,
+          "sku": "HF-ALD-TWN",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500014,
+          "inventory_quantity": 10,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-12-10T16:00:00Z",
+          "updated_at": "2026-07-16T16:00:00Z"
+        },
+        {
+          "id": 42101234500015,
+          "product_id": 7401234500004,
+          "title": "Queen",
+          "option1": "Queen",
+          "option2": null,
+          "sku": "HF-ALD-QUN",
+          "price": "268.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500015,
+          "inventory_quantity": 19,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-12-10T16:00:00Z",
+          "updated_at": "2026-07-23T16:00:00Z"
+        },
+        {
+          "id": 42101234500016,
+          "product_id": 7401234500004,
+          "title": "King",
+          "option1": "King",
+          "option2": null,
+          "sku": "HF-ALD-KNG",
+          "price": "308.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500016,
+          "inventory_quantity": 5,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-12-10T16:00:00Z",
+          "updated_at": "2026-07-28T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500004,
+          "product_id": 7401234500004,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/aubrey-linen-duvet-cover.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Aubrey Linen Duvet Cover"
+        }
+      ]
+    },
+    {
+      "id": 7401234500005,
+      "title": "Wick & Ash Candle — Fig",
+      "handle": "wick-and-ash-candle-fig",
+      "body_html": "<p>Coconut-soy blend, 60 hour burn. Fig leaf, cedar, black pepper.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Home",
+      "status": "active",
+      "tags": "home, candles",
+      "created_at": "2025-12-15T16:00:00Z",
+      "updated_at": "2026-07-03T16:00:00Z",
+      "published_at": "2025-12-16T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500017,
+          "product_id": 7401234500005,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-WAC-FIG",
+          "price": "42.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500017,
+          "inventory_quantity": 45,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-12-15T16:00:00Z",
+          "updated_at": "2026-08-03T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500005,
+          "product_id": 7401234500005,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/wick-and-ash-candle-fig.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Wick & Ash Candle — Fig"
+        }
+      ]
+    },
+    {
+      "id": 7401234500006,
+      "title": "Wick & Ash Candle — Cedar",
+      "handle": "wick-and-ash-candle-cedar",
+      "body_html": "<p>Coconut-soy blend, 60 hour burn. Cedar, vetiver, smoke.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Home",
+      "status": "active",
+      "tags": "home, candles",
+      "created_at": "2025-12-15T16:00:00Z",
+      "updated_at": "2026-07-12T16:00:00Z",
+      "published_at": "2025-12-16T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500018,
+          "product_id": 7401234500006,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-WAC-CED",
+          "price": "42.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500018,
+          "inventory_quantity": 28,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-12-15T16:00:00Z",
+          "updated_at": "2026-07-14T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500006,
+          "product_id": 7401234500006,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/wick-and-ash-candle-cedar.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Wick & Ash Candle — Cedar"
+        }
+      ]
+    },
+    {
+      "id": 7401234500007,
+      "title": "Halden Stoneware Mug",
+      "handle": "halden-stoneware-mug",
+      "body_html": "<p>Reactive glaze stoneware, 12oz. Dishwasher and microwave safe.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, stoneware, best-seller",
+      "created_at": "2024-09-11T16:00:00Z",
+      "updated_at": "2026-08-03T16:00:00Z",
+      "published_at": "2024-09-12T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Cream",
+            "Slate"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500019,
+          "product_id": 7401234500007,
+          "title": "Cream",
+          "option1": "Cream",
+          "option2": null,
+          "sku": "HF-HSM-CRM",
+          "price": "32.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500019,
+          "inventory_quantity": 68,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-09-11T16:00:00Z",
+          "updated_at": "2026-08-07T16:00:00Z"
+        },
+        {
+          "id": 42101234500020,
+          "product_id": 7401234500007,
+          "title": "Slate",
+          "option1": "Slate",
+          "option2": null,
+          "sku": "HF-HSM-SLT",
+          "price": "32.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500020,
+          "inventory_quantity": 6,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-09-11T16:00:00Z",
+          "updated_at": "2026-07-29T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500007,
+          "product_id": 7401234500007,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/halden-stoneware-mug.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Halden Stoneware Mug"
+        }
+      ]
+    },
+    {
+      "id": 7401234500008,
+      "title": "Fenwick Wool Runner 2x8",
+      "handle": "fenwick-wool-runner-2x8",
+      "body_html": null,
+      "vendor": "Harlow & Finch",
+      "product_type": "Rugs",
+      "status": "active",
+      "tags": "",
+      "created_at": "2025-05-19T16:00:00Z",
+      "updated_at": "2026-07-25T16:00:00Z",
+      "published_at": "2025-05-20T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500021,
+          "product_id": 7401234500008,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-FWR-28",
+          "price": "410.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500021,
+          "inventory_quantity": 8,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-05-19T16:00:00Z",
+          "updated_at": "2026-07-31T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500008,
+          "product_id": 7401234500008,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/fenwick-wool-runner-2x8.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Fenwick Wool Runner 2x8"
+        }
+      ]
+    },
+    {
+      "id": 7401234500009,
+      "title": "Corbin Cotton Robe",
+      "handle": "corbin-cotton-robe",
+      "body_html": "<p>Waffle-weave cotton robe with patch pockets and a shawl collar.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "apparel, loungewear, cotton",
+      "created_at": "2025-09-16T16:00:00Z",
+      "updated_at": "2026-07-04T16:00:00Z",
+      "published_at": "2025-09-17T16:00:00Z",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S/M",
+            "L/XL"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500022,
+          "product_id": 7401234500009,
+          "title": "S/M",
+          "option1": "S/M",
+          "option2": null,
+          "sku": "HF-CCR-SM",
+          "price": "118.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500022,
+          "inventory_quantity": 15,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-16T16:00:00Z",
+          "updated_at": "2026-07-21T16:00:00Z"
+        },
+        {
+          "id": 42101234500023,
+          "product_id": 7401234500009,
+          "title": "L/XL",
+          "option1": "L/XL",
+          "option2": null,
+          "sku": "HF-CCR-LXL",
+          "price": "118.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500023,
+          "inventory_quantity": 10,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-16T16:00:00Z",
+          "updated_at": "2026-07-30T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500009,
+          "product_id": 7401234500009,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/corbin-cotton-robe.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Corbin Cotton Robe"
+        }
+      ]
+    },
+    {
+      "id": 7401234500010,
+      "title": "Bellamy Sateen Sheet Set",
+      "handle": "bellamy-sateen-sheet-set",
+      "body_html": "<p>400-thread-count long-staple cotton sateen. Deep pockets to 17in.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "active",
+      "tags": "bedding, sheets, cotton",
+      "created_at": "2025-01-29T16:00:00Z",
+      "updated_at": "2026-07-01T16:00:00Z",
+      "published_at": "2025-01-30T16:00:00Z",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "Twin",
+            "Queen",
+            "King"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500024,
+          "product_id": 7401234500010,
+          "title": "Twin",
+          "option1": "Twin",
+          "option2": null,
+          "sku": "HF-BSS-TWN",
+          "price": "198.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500024,
+          "inventory_quantity": 9,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-29T16:00:00Z",
+          "updated_at": "2026-08-06T16:00:00Z"
+        },
+        {
+          "id": 42101234500025,
+          "product_id": 7401234500010,
+          "title": "Queen",
+          "option1": "Queen",
+          "option2": null,
+          "sku": "HF-BSS-QUN",
+          "price": "198.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500025,
+          "inventory_quantity": 27,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-29T16:00:00Z",
+          "updated_at": "2026-08-07T16:00:00Z"
+        },
+        {
+          "id": 42101234500026,
+          "product_id": 7401234500010,
+          "title": "King",
+          "option1": "King",
+          "option2": null,
+          "sku": "HF-BSS-KNG",
+          "price": "198.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500026,
+          "inventory_quantity": 12,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-29T16:00:00Z",
+          "updated_at": "2026-07-31T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500010,
+          "product_id": 7401234500010,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bellamy-sateen-sheet-set.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bellamy Sateen Sheet Set"
+        }
+      ]
+    },
+    {
+      "id": 7401234500011,
+      "title": "Norwood Cutting Board",
+      "handle": "norwood-cutting-board",
+      "body_html": "<p>End-grain walnut, 18x12, with juice groove and finger grips.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, walnut",
+      "created_at": "2025-07-08T16:00:00Z",
+      "updated_at": "2026-06-29T16:00:00Z",
+      "published_at": "2025-07-09T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500027,
+          "product_id": 7401234500011,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-NCB-1812",
+          "price": "88.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500027,
+          "inventory_quantity": 20,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-08T16:00:00Z",
+          "updated_at": "2026-08-04T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500011,
+          "product_id": 7401234500011,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/norwood-cutting-board.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Norwood Cutting Board"
+        }
+      ]
+    },
+    {
+      "id": 7401234500012,
+      "title": "Ridge Hollow Throw Pillow",
+      "handle": "ridge-hollow-throw-pillow",
+      "body_html": "<p>Slub cotton cover with a feather-down insert. 20x20.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Pillows & Throws",
+      "status": "active",
+      "tags": "home, pillows",
+      "created_at": "2026-01-14T16:00:00Z",
+      "updated_at": "2026-07-29T16:00:00Z",
+      "published_at": "2026-01-15T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Rust",
+            "Ink"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500028,
+          "product_id": 7401234500012,
+          "title": "Rust",
+          "option1": "Rust",
+          "option2": null,
+          "sku": "HF-RHP-RST",
+          "price": "68.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500028,
+          "inventory_quantity": 24,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2026-01-14T16:00:00Z",
+          "updated_at": "2026-08-11T16:00:00Z"
+        },
+        {
+          "id": 42101234500029,
+          "product_id": 7401234500012,
+          "title": "Ink",
+          "option1": "Ink",
+          "option2": null,
+          "sku": "HF-RHP-INK",
+          "price": "68.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500029,
+          "inventory_quantity": 18,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2026-01-14T16:00:00Z",
+          "updated_at": "2026-07-18T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500012,
+          "product_id": 7401234500012,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/ridge-hollow-throw-pillow.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Ridge Hollow Throw Pillow"
+        }
+      ]
+    },
+    {
+      "id": 7401234500013,
+      "title": "Bramble Waffle Throw",
+      "handle": "bramble-waffle-throw",
+      "body_html": "<p>Bramble Waffle Throw in a heavyweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Pillows & Throws",
+      "status": "active",
+      "tags": "home, decor",
+      "created_at": "2025-08-17T16:00:00Z",
+      "updated_at": "2026-07-04T16:00:00Z",
+      "published_at": "2025-08-18T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500030,
+          "product_id": 7401234500013,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-BRAMBLE",
+          "price": "148.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500030,
+          "inventory_quantity": 23,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-08-17T16:00:00Z",
+          "updated_at": "2026-07-31T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500013,
+          "product_id": 7401234500013,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bramble-waffle-throw.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bramble Waffle Throw"
+        }
+      ]
+    },
+    {
+      "id": 7401234500014,
+      "title": "Norwood Linen Pillowcase",
+      "handle": "norwood-linen-pillowcase",
+      "body_html": "<p>Norwood Linen Pillowcase in a washed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "active",
+      "tags": "",
+      "created_at": "2024-10-31T16:00:00Z",
+      "updated_at": "2026-08-02T16:00:00Z",
+      "published_at": "2024-11-01T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500031,
+          "product_id": 7401234500014,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-NORWOOD",
+          "price": "138.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500031,
+          "inventory_quantity": 2,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-10-31T16:00:00Z",
+          "updated_at": "2026-07-30T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500014,
+          "product_id": 7401234500014,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/norwood-linen-pillowcase.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Norwood Linen Pillowcase"
+        }
+      ]
+    },
+    {
+      "id": 7401234500015,
+      "title": "Calder Stoneware Bowl",
+      "handle": "calder-stoneware-bowl",
+      "body_html": "<p>Calder Stoneware Bowl in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, stoneware",
+      "created_at": "2024-10-31T16:00:00Z",
+      "updated_at": "2026-08-02T16:00:00Z",
+      "published_at": "2024-11-01T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Slate",
+            "Bone"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500032,
+          "product_id": 7401234500015,
+          "title": "Slate",
+          "option1": "Slate",
+          "option2": null,
+          "sku": "HF-CALDERS-SLA",
+          "price": "48.00",
+          "compare_at_price": "88.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500032,
+          "inventory_quantity": 31,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-10-31T16:00:00Z",
+          "updated_at": "2026-07-23T16:00:00Z"
+        },
+        {
+          "id": 42101234500033,
+          "product_id": 7401234500015,
+          "title": "Bone",
+          "option1": "Bone",
+          "option2": null,
+          "sku": "HF-CALDERS-BON",
+          "price": "48.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500033,
+          "inventory_quantity": 22,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-10-31T16:00:00Z",
+          "updated_at": "2026-07-17T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500015,
+          "product_id": 7401234500015,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/calder-stoneware-bowl.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Calder Stoneware Bowl"
+        }
+      ]
+    },
+    {
+      "id": 7401234500016,
+      "title": "Bellamy Cotton Robe",
+      "handle": "bellamy-cotton-robe",
+      "body_html": "<p>Bellamy Cotton Robe in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "apparel, cotton, best-seller",
+      "created_at": "2025-07-13T16:00:00Z",
+      "updated_at": "2026-08-05T16:00:00Z",
+      "published_at": "2025-07-14T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Rust",
+            "Bone",
+            "Fern"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500034,
+          "product_id": 7401234500016,
+          "title": "Rust",
+          "option1": "Rust",
+          "option2": null,
+          "sku": "HF-BELLAMY-RUS",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500034,
+          "inventory_quantity": 14,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-13T16:00:00Z",
+          "updated_at": "2026-07-22T16:00:00Z"
+        },
+        {
+          "id": 42101234500035,
+          "product_id": 7401234500016,
+          "title": "Bone",
+          "option1": "Bone",
+          "option2": null,
+          "sku": "HF-BELLAMY-BON",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500035,
+          "inventory_quantity": 9,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-13T16:00:00Z",
+          "updated_at": "2026-08-01T16:00:00Z"
+        },
+        {
+          "id": 42101234500036,
+          "product_id": 7401234500016,
+          "title": "Fern",
+          "option1": "Fern",
+          "option2": null,
+          "sku": "HF-BELLAMY-FER",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500036,
+          "inventory_quantity": 22,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-13T16:00:00Z",
+          "updated_at": "2026-08-09T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500016,
+          "product_id": 7401234500016,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bellamy-cotton-robe.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bellamy Cotton Robe"
+        }
+      ]
+    },
+    {
+      "id": 7401234500017,
+      "title": "Corbin Wool Runner",
+      "handle": "corbin-wool-runner",
+      "body_html": "<p>Corbin Wool Runner in a washed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Rugs",
+      "status": "active",
+      "tags": "rugs, wool, best-seller",
+      "created_at": "2025-06-19T16:00:00Z",
+      "updated_at": "2026-07-05T16:00:00Z",
+      "published_at": "2025-06-20T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500037,
+          "product_id": 7401234500017,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-CORBINW",
+          "price": "298.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500037,
+          "inventory_quantity": 42,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-06-19T16:00:00Z",
+          "updated_at": "2026-07-13T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500017,
+          "product_id": 7401234500017,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/corbin-wool-runner.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Corbin Wool Runner"
+        }
+      ]
+    },
+    {
+      "id": 7401234500018,
+      "title": "Bramble Ceramic Vase",
+      "handle": "bramble-ceramic-vase",
+      "body_html": "<p>Bramble Ceramic Vase in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Home",
+      "status": "active",
+      "tags": "home, decor",
+      "created_at": "2024-11-01T16:00:00Z",
+      "updated_at": "2026-08-01T16:00:00Z",
+      "published_at": "2024-11-02T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500038,
+          "product_id": 7401234500018,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-BRAMBLE",
+          "price": "158.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500038,
+          "inventory_quantity": 25,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-11-01T16:00:00Z",
+          "updated_at": "2026-07-13T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500018,
+          "product_id": 7401234500018,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bramble-ceramic-vase.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bramble Ceramic Vase"
+        }
+      ]
+    },
+    {
+      "id": 7401234500019,
+      "title": "Fenwick Sateen Pillowcase",
+      "handle": "fenwick-sateen-pillowcase",
+      "body_html": "<p>Fenwick Sateen Pillowcase in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "draft",
+      "tags": "bedding, linen",
+      "created_at": "2025-05-20T16:00:00Z",
+      "updated_at": "2026-08-05T16:00:00Z",
+      "published_at": null,
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500039,
+          "product_id": 7401234500019,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-FENWICK",
+          "price": "218.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500039,
+          "inventory_quantity": 14,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-05-20T16:00:00Z",
+          "updated_at": "2026-08-02T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500019,
+          "product_id": 7401234500019,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/fenwick-sateen-pillowcase.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Fenwick Sateen Pillowcase"
+        }
+      ]
+    },
+    {
+      "id": 7401234500020,
+      "title": "Thatcher Chore Coat",
+      "handle": "thatcher-chore-coat",
+      "body_html": null,
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "",
+      "created_at": "2025-12-13T16:00:00Z",
+      "updated_at": "2026-07-15T16:00:00Z",
+      "published_at": "2025-12-14T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500040,
+          "product_id": 7401234500020,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-THATCHER",
+          "price": "48.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500040,
+          "inventory_quantity": 20,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-12-13T16:00:00Z",
+          "updated_at": "2026-07-15T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500020,
+          "product_id": 7401234500020,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/thatcher-chore-coat.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Thatcher Chore Coat"
+        }
+      ]
+    },
+    {
+      "id": 7401234500021,
+      "title": "Bramble Merino Beanie",
+      "handle": "bramble-merino-beanie",
+      "body_html": "<p>Bramble Merino Beanie in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "apparel, cotton",
+      "created_at": "2024-12-29T16:00:00Z",
+      "updated_at": "2026-08-01T16:00:00Z",
+      "published_at": "2024-12-30T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500041,
+          "product_id": 7401234500021,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-BRAMBLE",
+          "price": "208.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500041,
+          "inventory_quantity": 18,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-12-29T16:00:00Z",
+          "updated_at": "2026-08-02T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500021,
+          "product_id": 7401234500021,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bramble-merino-beanie.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bramble Merino Beanie"
+        }
+      ]
+    },
+    {
+      "id": 7401234500022,
+      "title": "Bramble Canvas Tote",
+      "handle": "bramble-canvas-tote",
+      "body_html": "<p>Bramble Canvas Tote in a heavyweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Home",
+      "status": "active",
+      "tags": "home, decor",
+      "created_at": "2026-05-08T16:00:00Z",
+      "updated_at": "2026-07-06T16:00:00Z",
+      "published_at": "2026-05-09T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500042,
+          "product_id": 7401234500022,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-BRAMBLE",
+          "price": "318.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500042,
+          "inventory_quantity": 38,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2026-05-08T16:00:00Z",
+          "updated_at": "2026-07-13T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500022,
+          "product_id": 7401234500022,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bramble-canvas-tote.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bramble Canvas Tote"
+        }
+      ]
+    },
+    {
+      "id": 7401234500023,
+      "title": "Thatcher Bath Sheet",
+      "handle": "thatcher-bath-sheet",
+      "body_html": "<p>Thatcher Bath Sheet in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "active",
+      "tags": "",
+      "created_at": "2024-12-27T16:00:00Z",
+      "updated_at": "2026-08-11T16:00:00Z",
+      "published_at": "2024-12-28T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Ink",
+            "Bone",
+            "Flax"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500043,
+          "product_id": 7401234500023,
+          "title": "Ink",
+          "option1": "Ink",
+          "option2": null,
+          "sku": "HF-THATCHER-INK",
+          "price": "98.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500043,
+          "inventory_quantity": 9,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-12-27T16:00:00Z",
+          "updated_at": "2026-07-17T16:00:00Z"
+        },
+        {
+          "id": 42101234500044,
+          "product_id": 7401234500023,
+          "title": "Bone",
+          "option1": "Bone",
+          "option2": null,
+          "sku": "HF-THATCHER-BON",
+          "price": "98.00",
+          "compare_at_price": "138.00",
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500044,
+          "inventory_quantity": 7,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-12-27T16:00:00Z",
+          "updated_at": "2026-08-06T16:00:00Z"
+        },
+        {
+          "id": 42101234500045,
+          "product_id": 7401234500023,
+          "title": "Flax",
+          "option1": "Flax",
+          "option2": null,
+          "sku": "HF-THATCHER-FLA",
+          "price": "98.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500045,
+          "inventory_quantity": 40,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-12-27T16:00:00Z",
+          "updated_at": "2026-07-21T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500023,
+          "product_id": 7401234500023,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/thatcher-bath-sheet.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Thatcher Bath Sheet"
+        }
+      ]
+    },
+    {
+      "id": 7401234500024,
+      "title": "Corbin Cutting Board",
+      "handle": "corbin-cutting-board",
+      "body_html": "<p>Corbin Cutting Board in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, stoneware",
+      "created_at": "2025-05-13T16:00:00Z",
+      "updated_at": "2026-07-27T16:00:00Z",
+      "published_at": "2025-05-14T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Slate",
+            "Flax"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500046,
+          "product_id": 7401234500024,
+          "title": "Slate",
+          "option1": "Slate",
+          "option2": null,
+          "sku": "HF-CORBINC-SLA",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500046,
+          "inventory_quantity": 9,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-05-13T16:00:00Z",
+          "updated_at": "2026-07-20T16:00:00Z"
+        },
+        {
+          "id": 42101234500047,
+          "product_id": 7401234500024,
+          "title": "Flax",
+          "option1": "Flax",
+          "option2": null,
+          "sku": "HF-CORBINC-FLA",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500047,
+          "inventory_quantity": 41,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-05-13T16:00:00Z",
+          "updated_at": "2026-08-03T16:00:00Z"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": 7401234500025,
+      "title": "Bramble Throw Pillow",
+      "handle": "bramble-throw-pillow",
+      "body_html": "<p>Bramble Throw Pillow in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Pillows & Throws",
+      "status": "active",
+      "tags": "home, decor",
+      "created_at": "2024-09-18T16:00:00Z",
+      "updated_at": "2026-07-07T16:00:00Z",
+      "published_at": "2024-09-19T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Rust",
+            "Bone",
+            "Fern"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500048,
+          "product_id": 7401234500025,
+          "title": "Rust",
+          "option1": "Rust",
+          "option2": null,
+          "sku": "HF-BRAMBLE-RUS",
+          "price": "298.00",
+          "compare_at_price": "338.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500048,
+          "inventory_quantity": 36,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-09-18T16:00:00Z",
+          "updated_at": "2026-08-11T16:00:00Z"
+        },
+        {
+          "id": 42101234500049,
+          "product_id": 7401234500025,
+          "title": "Bone",
+          "option1": "Bone",
+          "option2": null,
+          "sku": "HF-BRAMBLE-BON",
+          "price": "298.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500049,
+          "inventory_quantity": 11,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-09-18T16:00:00Z",
+          "updated_at": "2026-07-22T16:00:00Z"
+        },
+        {
+          "id": 42101234500050,
+          "product_id": 7401234500025,
+          "title": "Fern",
+          "option1": "Fern",
+          "option2": null,
+          "sku": "HF-BRAMBLE-FER",
+          "price": "298.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500050,
+          "inventory_quantity": 21,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-09-18T16:00:00Z",
+          "updated_at": "2026-07-28T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500025,
+          "product_id": 7401234500025,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bramble-throw-pillow.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bramble Throw Pillow"
+        }
+      ]
+    },
+    {
+      "id": 7401234500026,
+      "title": "Bellamy Dinner Plate",
+      "handle": "bellamy-dinner-plate",
+      "body_html": "<p>Bellamy Dinner Plate in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, stoneware",
+      "created_at": "2025-01-28T16:00:00Z",
+      "updated_at": "2026-08-11T16:00:00Z",
+      "published_at": "2025-01-29T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500051,
+          "product_id": 7401234500026,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-BELLAMY",
+          "price": "268.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500051,
+          "inventory_quantity": 31,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-28T16:00:00Z",
+          "updated_at": "2026-07-31T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500026,
+          "product_id": 7401234500026,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bellamy-dinner-plate.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bellamy Dinner Plate"
+        }
+      ]
+    },
+    {
+      "id": 7401234500027,
+      "title": "Wren Waffle Throw",
+      "handle": "wren-waffle-throw",
+      "body_html": "<p>Wren Waffle Throw in a heavyweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Pillows & Throws",
+      "status": "active",
+      "tags": "home, decor, best-seller",
+      "created_at": "2025-09-06T16:00:00Z",
+      "updated_at": "2026-08-01T16:00:00Z",
+      "published_at": "2025-09-07T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500052,
+          "product_id": 7401234500027,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-WRENWAF",
+          "price": "98.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500052,
+          "inventory_quantity": 22,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-06T16:00:00Z",
+          "updated_at": "2026-07-21T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500027,
+          "product_id": 7401234500027,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/wren-waffle-throw.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Wren Waffle Throw"
+        }
+      ]
+    },
+    {
+      "id": 7401234500028,
+      "title": "Wren Linen Pillowcase",
+      "handle": "wren-linen-pillowcase",
+      "body_html": "<p>Wren Linen Pillowcase in a heavyweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "active",
+      "tags": "bedding, linen, best-seller",
+      "created_at": "2025-06-02T16:00:00Z",
+      "updated_at": "2026-07-19T16:00:00Z",
+      "published_at": "2025-06-03T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500053,
+          "product_id": 7401234500028,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-WRENLIN",
+          "price": "288.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500053,
+          "inventory_quantity": 27,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-06-02T16:00:00Z",
+          "updated_at": "2026-07-31T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500028,
+          "product_id": 7401234500028,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/wren-linen-pillowcase.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Wren Linen Pillowcase"
+        }
+      ]
+    },
+    {
+      "id": 7401234500029,
+      "title": "Halden Stoneware Bowl",
+      "handle": "halden-stoneware-bowl",
+      "body_html": "<p>Halden Stoneware Bowl in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, stoneware, best-seller",
+      "created_at": "2025-01-21T16:00:00Z",
+      "updated_at": "2026-07-10T16:00:00Z",
+      "published_at": "2025-01-22T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Slate",
+            "Bone"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500054,
+          "product_id": 7401234500029,
+          "title": "Slate",
+          "option1": "Slate",
+          "option2": null,
+          "sku": "HF-HALDENS-SLA",
+          "price": "88.00",
+          "compare_at_price": "128.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500054,
+          "inventory_quantity": 7,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-21T16:00:00Z",
+          "updated_at": "2026-08-04T16:00:00Z"
+        },
+        {
+          "id": 42101234500055,
+          "product_id": 7401234500029,
+          "title": "Bone",
+          "option1": "Bone",
+          "option2": null,
+          "sku": "HF-HALDENS-BON",
+          "price": "88.00",
+          "compare_at_price": "128.00",
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500055,
+          "inventory_quantity": 8,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-21T16:00:00Z",
+          "updated_at": "2026-07-26T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500029,
+          "product_id": 7401234500029,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/halden-stoneware-bowl.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Halden Stoneware Bowl"
+        }
+      ]
+    },
+    {
+      "id": 7401234500030,
+      "title": "Norwood Cotton Robe",
+      "handle": "norwood-cotton-robe",
+      "body_html": "<p>Norwood Cotton Robe in a washed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "apparel, cotton",
+      "created_at": "2025-07-30T16:00:00Z",
+      "updated_at": "2026-07-21T16:00:00Z",
+      "published_at": "2025-07-31T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500056,
+          "product_id": 7401234500030,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-NORWOOD",
+          "price": "248.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500056,
+          "inventory_quantity": 38,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-30T16:00:00Z",
+          "updated_at": "2026-07-25T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500030,
+          "product_id": 7401234500030,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/norwood-cotton-robe.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Norwood Cotton Robe"
+        }
+      ]
+    },
+    {
+      "id": 7401234500031,
+      "title": "Ellery Wool Runner",
+      "handle": "ellery-wool-runner",
+      "body_html": "<p>Ellery Wool Runner in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Rugs",
+      "status": "active",
+      "tags": "rugs, wool, best-seller",
+      "created_at": "2025-07-10T16:00:00Z",
+      "updated_at": "2026-07-11T16:00:00Z",
+      "published_at": "2025-07-11T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500057,
+          "product_id": 7401234500031,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-ELLERYW",
+          "price": "88.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500057,
+          "inventory_quantity": 6,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-10T16:00:00Z",
+          "updated_at": "2026-08-05T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500031,
+          "product_id": 7401234500031,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/ellery-wool-runner.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Ellery Wool Runner"
+        }
+      ]
+    },
+    {
+      "id": 7401234500032,
+      "title": "Ellery Ceramic Vase",
+      "handle": "ellery-ceramic-vase",
+      "body_html": "<p>Ellery Ceramic Vase in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Home",
+      "status": "archived",
+      "tags": "home, decor, best-seller",
+      "created_at": "2024-11-30T16:00:00Z",
+      "updated_at": "2026-07-21T16:00:00Z",
+      "published_at": "2024-12-01T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500058,
+          "product_id": 7401234500032,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-ELLERYC",
+          "price": "198.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500058,
+          "inventory_quantity": 26,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2024-11-30T16:00:00Z",
+          "updated_at": "2026-07-15T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500032,
+          "product_id": 7401234500032,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/ellery-ceramic-vase.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Ellery Ceramic Vase"
+        }
+      ]
+    },
+    {
+      "id": 7401234500033,
+      "title": "Halden Sateen Pillowcase",
+      "handle": "halden-sateen-pillowcase",
+      "body_html": "<p>Halden Sateen Pillowcase in a heavyweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "active",
+      "tags": "bedding, linen",
+      "created_at": "2025-07-18T16:00:00Z",
+      "updated_at": "2026-06-28T16:00:00Z",
+      "published_at": "2025-07-19T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500059,
+          "product_id": 7401234500033,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-HALDENS",
+          "price": "238.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500059,
+          "inventory_quantity": 7,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-07-18T16:00:00Z",
+          "updated_at": "2026-08-02T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500033,
+          "product_id": 7401234500033,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/halden-sateen-pillowcase.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Halden Sateen Pillowcase"
+        }
+      ]
+    },
+    {
+      "id": 7401234500034,
+      "title": "Fenwick Chore Coat",
+      "handle": "fenwick-chore-coat",
+      "body_html": "<p>Fenwick Chore Coat in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "apparel, cotton, best-seller",
+      "created_at": "2025-09-21T16:00:00Z",
+      "updated_at": "2026-08-08T16:00:00Z",
+      "published_at": "2025-09-22T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500060,
+          "product_id": 7401234500034,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-FENWICK",
+          "price": "48.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500060,
+          "inventory_quantity": 2,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-21T16:00:00Z",
+          "updated_at": "2026-07-17T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500034,
+          "product_id": 7401234500034,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/fenwick-chore-coat.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Fenwick Chore Coat"
+        }
+      ]
+    },
+    {
+      "id": 7401234500035,
+      "title": "Fenwick Merino Beanie",
+      "handle": "fenwick-merino-beanie",
+      "body_html": "<p>Fenwick Merino Beanie in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Apparel",
+      "status": "active",
+      "tags": "",
+      "created_at": "2025-09-02T16:00:00Z",
+      "updated_at": "2026-07-22T16:00:00Z",
+      "published_at": "2025-09-03T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Rust",
+            "Ink",
+            "Flax"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500061,
+          "product_id": 7401234500035,
+          "title": "Rust",
+          "option1": "Rust",
+          "option2": null,
+          "sku": "HF-FENWICK-RUS",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500061,
+          "inventory_quantity": 18,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-02T16:00:00Z",
+          "updated_at": "2026-08-05T16:00:00Z"
+        },
+        {
+          "id": 42101234500062,
+          "product_id": 7401234500035,
+          "title": "Ink",
+          "option1": "Ink",
+          "option2": null,
+          "sku": "HF-FENWICK-INK",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500062,
+          "inventory_quantity": 33,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-02T16:00:00Z",
+          "updated_at": "2026-07-29T16:00:00Z"
+        },
+        {
+          "id": 42101234500063,
+          "product_id": 7401234500035,
+          "title": "Flax",
+          "option1": "Flax",
+          "option2": null,
+          "sku": "HF-FENWICK-FLA",
+          "price": "228.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500063,
+          "inventory_quantity": 34,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-02T16:00:00Z",
+          "updated_at": "2026-08-05T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500035,
+          "product_id": 7401234500035,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/fenwick-merino-beanie.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Fenwick Merino Beanie"
+        }
+      ]
+    },
+    {
+      "id": 7401234500036,
+      "title": "Ellery Canvas Tote",
+      "handle": "ellery-canvas-tote",
+      "body_html": "<p>Ellery Canvas Tote in a heavyweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Home",
+      "status": "active",
+      "tags": "home, decor",
+      "created_at": "2026-02-26T16:00:00Z",
+      "updated_at": "2026-07-23T16:00:00Z",
+      "published_at": "2026-02-27T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500064,
+          "product_id": 7401234500036,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-ELLERYC",
+          "price": "318.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500064,
+          "inventory_quantity": 28,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2026-02-26T16:00:00Z",
+          "updated_at": "2026-08-02T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500036,
+          "product_id": 7401234500036,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/ellery-canvas-tote.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Ellery Canvas Tote"
+        }
+      ]
+    },
+    {
+      "id": 7401234500037,
+      "title": "Bramble Bath Sheet",
+      "handle": "bramble-bath-sheet",
+      "body_html": "<p>Bramble Bath Sheet in a washed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Bedding",
+      "status": "active",
+      "tags": "bedding, linen",
+      "created_at": "2025-09-04T16:00:00Z",
+      "updated_at": "2026-07-07T16:00:00Z",
+      "published_at": "2025-09-05T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500065,
+          "product_id": 7401234500037,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-BRAMBLE",
+          "price": "88.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500065,
+          "inventory_quantity": 7,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-09-04T16:00:00Z",
+          "updated_at": "2026-07-26T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500037,
+          "product_id": 7401234500037,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/bramble-bath-sheet.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Bramble Bath Sheet"
+        }
+      ]
+    },
+    {
+      "id": 7401234500038,
+      "title": "Thatcher Cutting Board",
+      "handle": "thatcher-cutting-board",
+      "body_html": "<p>Thatcher Cutting Board in a brushed finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, stoneware",
+      "created_at": "2025-01-25T16:00:00Z",
+      "updated_at": "2026-07-11T16:00:00Z",
+      "published_at": "2025-01-26T16:00:00Z",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Bone",
+            "Ink",
+            "Slate"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500066,
+          "product_id": 7401234500038,
+          "title": "Bone",
+          "option1": "Bone",
+          "option2": null,
+          "sku": "HF-THATCHER-BON",
+          "price": "238.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500066,
+          "inventory_quantity": 43,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-25T16:00:00Z",
+          "updated_at": "2026-08-01T16:00:00Z"
+        },
+        {
+          "id": 42101234500067,
+          "product_id": 7401234500038,
+          "title": "Ink",
+          "option1": "Ink",
+          "option2": null,
+          "sku": "HF-THATCHER-INK",
+          "price": "238.00",
+          "compare_at_price": null,
+          "position": 2,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500067,
+          "inventory_quantity": 31,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-25T16:00:00Z",
+          "updated_at": "2026-07-25T16:00:00Z"
+        },
+        {
+          "id": 42101234500068,
+          "product_id": 7401234500038,
+          "title": "Slate",
+          "option1": "Slate",
+          "option2": null,
+          "sku": "HF-THATCHER-SLA",
+          "price": "238.00",
+          "compare_at_price": null,
+          "position": 3,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500068,
+          "inventory_quantity": 22,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-01-25T16:00:00Z",
+          "updated_at": "2026-07-22T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500038,
+          "product_id": 7401234500038,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/thatcher-cutting-board.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Thatcher Cutting Board"
+        }
+      ]
+    },
+    {
+      "id": 7401234500039,
+      "title": "Calder Throw Pillow",
+      "handle": "calder-throw-pillow",
+      "body_html": "<p>Calder Throw Pillow in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Pillows & Throws",
+      "status": "active",
+      "tags": "home, decor, best-seller",
+      "created_at": "2026-02-28T16:00:00Z",
+      "updated_at": "2026-07-06T16:00:00Z",
+      "published_at": "2026-03-01T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500069,
+          "product_id": 7401234500039,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-CALDERT",
+          "price": "128.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500069,
+          "inventory_quantity": 17,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2026-02-28T16:00:00Z",
+          "updated_at": "2026-07-20T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500039,
+          "product_id": 7401234500039,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/calder-throw-pillow.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Calder Throw Pillow"
+        }
+      ]
+    },
+    {
+      "id": 7401234500040,
+      "title": "Halden Dinner Plate",
+      "handle": "halden-dinner-plate",
+      "body_html": "<p>Halden Dinner Plate in a midweight finish.</p>",
+      "vendor": "Harlow & Finch",
+      "product_type": "Kitchen",
+      "status": "active",
+      "tags": "kitchen, stoneware",
+      "created_at": "2025-04-01T16:00:00Z",
+      "updated_at": "2026-07-07T16:00:00Z",
+      "published_at": "2025-04-02T16:00:00Z",
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42101234500070,
+          "product_id": 7401234500040,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "sku": "HF-HALDEND",
+          "price": "98.00",
+          "compare_at_price": null,
+          "position": 1,
+          "inventory_policy": "deny",
+          "inventory_management": "shopify",
+          "inventory_item_id": 44201234500070,
+          "inventory_quantity": 20,
+          "weight": 1.2,
+          "weight_unit": "lb",
+          "taxable": true,
+          "requires_shipping": true,
+          "created_at": "2025-04-01T16:00:00Z",
+          "updated_at": "2026-07-22T16:00:00Z"
+        }
+      ],
+      "images": [
+        {
+          "id": 7401333500040,
+          "product_id": 7401234500040,
+          "src": "https://cdn.shopify.com/s/files/1/harlow-finch/halden-dinner-plate.jpg",
+          "width": 1400,
+          "height": 1400,
+          "alt": "Halden Dinner Plate"
+        }
+      ]
+    }
+  ]
+}
