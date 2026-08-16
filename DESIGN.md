@@ -1,6 +1,6 @@
 # DESIGN
 
-**Loom:** <!-- link here, 5 minutes, hard cap -->
+**Loom:** https://www.loom.com/share/6b449b354dfe49fda53ff61ff6560223
 
 ## The shape of it
 
