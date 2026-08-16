@@ -37,8 +37,17 @@ function fitVerdict(reviews) {
 
 	if (tally.size === 0) return null
 
-	const [verdict, count] = [...tally].sort((a, b) => b[1] - a[1])[0]
-	return { verdict, count }
+	const ranked = [...tally].sort((a, b) => b[1] - a[1])
+	const [verdict, count] = ranked[0]
+	const runnerUp = ranked[1]
+
+	return {
+		verdict,
+		count,
+		// A tie means reviewers genuinely disagree. Picking one and reporting it as
+		// the answer would hide that, so the caller says so instead.
+		split: runnerUp && runnerUp[1] === count ? { verdict: runnerUp[0], count: runnerUp[1] } : null,
+	}
 }
 
 /**
@@ -71,8 +80,9 @@ const STOPWORDS = new Set([
 function resolveProduct(model, text) {
 	const queryTokens = tokenise(text).filter((t) => !STOPWORDS.has(t))
 
+	// Deduped: a word the shopper repeats shouldn't score a product twice.
 	const scores = new Map()
-	for (const token of queryTokens) {
+	for (const token of new Set(queryTokens)) {
 		for (const id of model.productIndex.get(token) ?? []) {
 			scores.set(id, (scores.get(id) ?? 0) + 1)
 		}
@@ -81,26 +91,40 @@ function resolveProduct(model, text) {
 	if (scores.size === 0) return null
 
 	const best = Math.max(...scores.values())
+	const asked = new Set(queryTokens)
+
+	// Fewest title words the shopper didn't say wins. Counted once per candidate
+	// rather than on every comparison.
 	const tied = [...scores]
 		.filter(([, score]) => score === best)
 		.map(([id]) => model.products.get(id))
+		.map((product) => ({
+			product,
+			extras: tokenise(product.title).filter((t) => !asked.has(t)).length,
+		}))
+		.sort((a, b) => a.extras - b.extras)
 
-	const extras = (p) => tokenise(p.title).filter((t) => !queryTokens.includes(t)).length
-	tied.sort((a, b) => extras(a) - extras(b))
-
-	const chosen = tied[0]
-	const chosenTokens = tokenise(chosen.title)
+	const chosen = tied[0].product
+	const chosenTokens = new Set(tokenise(chosen.title))
 
 	return {
 		product: chosen,
-		alternatives: tied.slice(1),
-		leftover: queryTokens.filter((t) => !chosenTokens.includes(t)),
+		alternatives: tied.slice(1).map((t) => t.product),
+		leftover: queryTokens.filter((t) => !chosenTokens.has(t)),
 	}
 }
 
 /** "shopify:42101234500001" -> "42101234500001": citations carry the vendor's own id. */
 function vendorId(namespacedId) {
 	return namespacedId.slice(namespacedId.indexOf(':') + 1)
+}
+
+/**
+ * "shopify:42101234500001" -> "shopify". Read off the key rather than assumed,
+ * which is the whole point of prefixing it in the first place.
+ */
+function sourceOf(namespacedId) {
+	return namespacedId.slice(0, namespacedId.indexOf(':'))
 }
 
 /** Shopify names a single-variant product's only variant "Default Title". Never show it. */
@@ -211,9 +235,9 @@ function retrieveAvailability(model, question) {
 			.filter((v) => (model.onlineStock.get(v.inventory_item_id)?.quantity ?? 0) > 0)
 			.map((v) => v.title),
 		citations: [
-			{ source: 'shopify', type: 'variant', record_id: vendorId(variant.id) },
+			{ source: sourceOf(variant.id), type: 'variant', record_id: vendorId(variant.id) },
 			...stock.location_ids.map((id) => ({
-				source: 'shopify',
+				source: sourceOf(id),
 				type: 'location',
 				record_id: vendorId(id),
 			})),
@@ -330,6 +354,14 @@ function composeProductReviews(f) {
 		? ` There's also a ${listOf(f.alternatives)}, if you meant that.`
 		: ''
 
+	if (f.verdict?.split) {
+		return (
+			`Opinion is split on the ${f.product.title} — ${f.verdict.count} of the ` +
+			`${f.matching} reviews that mention fit say it ${f.verdict.verdict}, and ` +
+			`${f.verdict.split.count} say it ${f.verdict.split.verdict}.${aside}`
+		)
+	}
+
 	if (f.verdict) {
 		// One review is thin evidence, and saying so is more use than hiding it.
 		const agreement =
@@ -391,12 +423,17 @@ function retrieveBrandReputation(model, question) {
 	}
 
 	const brandReviews = model.reviewsBySubject.get(model.brand.id) ?? []
-	const onTopic = model.reviews.filter((r) => r.topics.includes(topic))
-	const rest = brandReviews.filter((r) => !r.topics.includes(topic))
 
-	if (onTopic.length === 0) {
+	// Anything that speaks to the topic, from any source. This is what gets cited.
+	const evidence = model.reviews.filter((r) => r.topics.includes(topic))
+	if (evidence.length === 0) {
 		return { found: false, reason: 'topic_unmentioned', topic, citations: [] }
 	}
+
+	// The comparison is brand reviews against brand reviews, so both sides are the
+	// same kind of thing. A product review is evidence, not a comparable.
+	const brandOnTopic = brandReviews.filter((r) => r.topics.includes(topic))
+	const brandRest = brandReviews.filter((r) => !r.topics.includes(topic))
 
 	const policy = findPolicy(model, topic)
 	const terms = policy ? policyTerms(policy) : null
@@ -409,21 +446,36 @@ function retrieveBrandReputation(model, question) {
 
 	const asCitation = (r) => ({ source: r.source, type: 'review', record_id: vendorId(r.id) })
 
+	// A review tagged with both the topic and its contrast lands in both lists, so
+	// the citation list is deduped before it goes out.
+	const seen = new Set()
+	const citations = [
+		...(hasTerms
+			? [{ source: sourceOf(policy.id), type: 'policy', record_id: vendorId(policy.id) }]
+			: []),
+		...contrast.map(asCitation),
+		...evidence.map(asCitation),
+	].filter((c) => {
+		const key = `${c.source}:${c.record_id}`
+		if (seen.has(key)) return false
+		seen.add(key)
+		return true
+	})
+
 	return {
 		found: true,
 		topic,
 		terms: hasTerms ? terms : null,
-		mentioning: { count: onTopic.length, mean: average(onTopic) },
+		mentioning: brandOnTopic.length
+			? { count: brandOnTopic.length, mean: average(brandOnTopic) }
+			: null,
 		// every brand review can mention the topic, which leaves nothing to compare against
-		others: rest.length ? { mean: average(rest) } : null,
+		others: brandRest.length ? { mean: average(brandRest) } : null,
+		// corroboration from the product side — cited and named, but never pooled into
+		// the brand statistic, which would be comparing two different populations
+		fromProducts: evidence.filter((r) => r.subject_type === 'product').length,
 		contrast: contrast.length ? { topic: contrastTopic, mean: average(contrast) } : null,
-		citations: [
-			...(hasTerms
-				? [{ source: 'shopify', type: 'policy', record_id: vendorId(policy.id) }]
-				: []),
-			...contrast.map(asCitation),
-			...onTopic.map(asCitation),
-		],
+		citations,
 	}
 }
 
@@ -444,18 +496,37 @@ function composeBrandReputation(f) {
 		parts.push(`The published policy sets ${listOf(stated)}.`)
 	}
 
-	parts.push(
-		f.others
-			? `Across reviews, the ${f.mentioning.count} that mention ${f.topic}s average ` +
-					`${f.mentioning.mean} out of 5, against ${f.others.mean} for everything else.`
-			: `The ${f.mentioning.count} reviews that mention ${f.topic}s average ` +
-					`${f.mentioning.mean} out of 5.`
-	)
+	if (f.mentioning && f.others) {
+		parts.push(
+			`Across the brand's own reviews, the ${f.mentioning.count} that mention ` +
+				`${f.topic}s average ${f.mentioning.mean} out of 5, against ${f.others.mean} ` +
+				`for the rest.`
+		)
+	} else if (f.mentioning) {
+		parts.push(
+			`All ${f.mentioning.count} of the brand's reviews mention ${f.topic}s; they ` +
+				`average ${f.mentioning.mean} out of 5.`
+		)
+	}
+
+	if (f.fromProducts) {
+		parts.push(
+			f.fromProducts === 1
+				? 'One product review mentions it too.'
+				: `${f.fromProducts} product reviews mention it too.`
+		)
+	}
 
 	// Stated plainly rather than judged: on another merchant the contrast could run
 	// the other way, and the two numbers side by side already make the point.
 	if (f.contrast) {
 		parts.push(`Reviews mentioning ${f.contrast.topic}s average ${f.contrast.mean}.`)
+	}
+
+	// Only product reviews mentioned it and there is no policy, so there is nothing
+	// to say at the brand level — but the envelope still needs a sentence.
+	if (parts.length === 0) {
+		return `I can't say much about ${f.topic}s — nothing at the brand level mentions them.`
 	}
 
 	return parts.join(' ')

@@ -4,12 +4,21 @@
  * not belong in a 200ms read path, and this is the part of the design most likely
  * to need work on another merchant's data. It misses reviews that describe a
  * returns experience without naming it — see DESIGN.md.
+ *
+ * An array rather than an object because the order is meaningful: a question is
+ * routed by the first topic it matches, so the narrowest pattern comes first.
  */
-const TOPIC_PATTERNS = {
-	fit: /\b(fit|fits|fitted|size|sized|sizing|runs|small|large|big|tight|loose|roomy|boxy|snug|cut)\b/i,
-	exchange: /\b(exchange|exchanged|exchanges)\b/i,
-	refund: /\b(refund|refunds|refunded|return|returns|returned|restock|restocking)\b/i,
-}
+const TOPIC_PATTERNS = [
+	{
+		topic: 'fit',
+		pattern: /\b(fit|fits|fitted|size|sized|sizing|runs|small|large|big|tight|loose|roomy|boxy|snug|cut)\b/i,
+	},
+	{ topic: 'exchange', pattern: /\b(exchange|exchanged|exchanges)\b/i },
+	{
+		topic: 'refund',
+		pattern: /\b(refund|refunds|refunded|return|returns|returned|restock|restocking)\b/i,
+	},
+]
 
 /**
  * Splits text into lowercase word tokens. Exported because answer.js has to split
@@ -39,7 +48,7 @@ export function topicsFor(title, text) {
 	const haystack = `${title} ${text}`
 	const found = []
 
-	for (const [topic, pattern] of Object.entries(TOPIC_PATTERNS)) {
+	for (const { topic, pattern } of TOPIC_PATTERNS) {
 		if (pattern.test(haystack)) {
 			found.push(topic)
 		}
@@ -92,7 +101,6 @@ export function normalize(raw) {
 			id,
 			title: p.title,
 			status: p.status,
-			source_ids: { shopify: String(p.id) },
 			as_of: p.updated_at,
 		})
 
