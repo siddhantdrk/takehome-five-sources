@@ -222,24 +222,40 @@ function retrieveAvailability(model, question) {
 		location_ids: [],
 	}
 
+	const tracked = variant.inventory_management !== null
+	const backorderable = variant.inventory_policy === 'continue'
+
+	// Siblings are only worth gathering when this variant is a flat no. Anywhere else
+	// they go unmentioned, and a citation for something the answer never claimed is
+	// noise rather than evidence.
+	const offerSiblings = tracked && !backorderable && stock.quantity === 0
+	const inStock = offerSiblings
+		? siblings
+				.filter((v) => v.id !== variant.id)
+				.filter((v) => (model.onlineStock.get(v.inventory_item_id)?.quantity ?? 0) > 0)
+		: []
+
 	return {
 		found: true,
 		product,
 		variant,
-		tracked: variant.inventory_management !== null,
-		backorderable: variant.inventory_policy === 'continue',
+		tracked,
+		backorderable,
 		sellable_online: stock.quantity,
 		as_of: stock.as_of,
-		alternatives: siblings
-			.filter((v) => v.id !== variant.id)
-			.filter((v) => (model.onlineStock.get(v.inventory_item_id)?.quantity ?? 0) > 0)
-			.map((v) => v.title),
+		alternatives: inStock.map((v) => v.title),
 		citations: [
+			{ source: sourceOf(product.id), type: 'product', record_id: vendorId(product.id) },
 			{ source: sourceOf(variant.id), type: 'variant', record_id: vendorId(variant.id) },
 			...stock.location_ids.map((id) => ({
 				source: sourceOf(id),
 				type: 'location',
 				record_id: vendorId(id),
+			})),
+			...inStock.map((v) => ({
+				source: sourceOf(v.id),
+				type: 'variant',
+				record_id: vendorId(v.id),
 			})),
 		],
 	}
@@ -335,11 +351,23 @@ function retrieveProductReviews(model, question) {
 		mean: average(relevant),
 		verdict: topic === 'fit' ? fitVerdict(relevant) : null,
 		alternatives: alternatives.map((p) => p.title),
-		citations: relevant.map((r) => ({
-			source: r.source,
-			type: 'review',
-			record_id: vendorId(r.id),
-		})),
+		// The product, the vendor record the reviews were matched through, the product
+		// named as an alternative, then the reviews themselves — the whole path, so the
+		// join can be checked rather than taken on trust.
+		citations: [
+			{ source: sourceOf(product.id), type: 'product', record_id: vendorId(product.id) },
+			...(model.productSources.get(product.id) ?? []),
+			...alternatives.map((p) => ({
+				source: sourceOf(p.id),
+				type: 'product',
+				record_id: vendorId(p.id),
+			})),
+			...relevant.map((r) => ({
+				source: r.source,
+				type: 'review',
+				record_id: vendorId(r.id),
+			})),
+		],
 	}
 }
 

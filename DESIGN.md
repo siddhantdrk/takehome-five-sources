@@ -205,6 +205,7 @@ location.
 | `productIndex` | token | resolution | catalogue changes |
 | `variantsByProduct` | product | alternatives | catalogue changes |
 | `reviewsBySubject` | subject | Q2 and Q3 | reviews change |
+| `productSources` | product | citing the cross-vendor join | a vendor mapping changes |
 
 - **Per-location rows aren't a choice.** A webhook reports one location; the total
   can only be assembled from the others. The rollup sits on top of them rather than

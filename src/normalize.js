@@ -76,6 +76,9 @@ export function topicsFor(title, text) {
  *   variantsByProduct  Map  product id -> variants
  *   reviewsBySubject   Map  subject id -> reviews
  *
+ * And the join's own paper trail:
+ *   productSources     Map  product id -> the vendor records it was matched through
+ *
  * The joins happen here rather than at read time: variant -> inventory item ->
  * location, and Yotpo review -> Yotpo product -> Shopify product.
  *
@@ -142,9 +145,24 @@ export function normalize(raw) {
 
 	// Yotpo keeps its own product catalogue, so a review points at a Yotpo id, not
 	// a Shopify one. external_product_id is the bridge, and it is already a string.
+	//
+	// The bridge record is kept, not just used: it is the only thing that proves a
+	// Yotpo review belongs to this Shopify product, so an answer resting on those
+	// reviews has to be able to cite it.
 	const yotpoToShopify = new Map()
+	const productSources = new Map()
 	for (const yp of raw.yotpo.products.products) {
-		yotpoToShopify.set(yp.id, `shopify:${yp.external_product_id}`)
+		const shopifyId = `shopify:${yp.external_product_id}`
+		yotpoToShopify.set(yp.id, shopifyId)
+
+		if (!productSources.has(shopifyId)) {
+			productSources.set(shopifyId, [])
+		}
+		productSources.get(shopifyId).push({
+			source: 'yotpo',
+			type: 'product',
+			record_id: String(yp.id),
+		})
 	}
 
 	const reviews = []
@@ -272,5 +290,6 @@ export function normalize(raw) {
 		productIndex,
 		variantsByProduct,
 		reviewsBySubject,
+		productSources,
 	}
 }
