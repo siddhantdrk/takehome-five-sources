@@ -182,15 +182,10 @@ erDiagram
     }
 ```
 
-**MERCHANT is drawn but not built.** It is what makes Brand and Policy siblings
-rather than relatives. `merchant_id` sits on every entity rather than being reached
-through a join — vendor ids are only unique inside one shop, so two merchants can
-hold the same Shopify inventory item id, and Availability keys on it. The CLI is
-handed one merchant per run, so there is nothing to scope there.
-
-Grain is the primary key: one row per product, variant, review and policy, one
-brand per merchant, and one availability row per merchant, inventory item and
-location.
+- **MERCHANT is drawn, not built.** The CLI gets one merchant per run. It is what
+  makes Brand and Policy siblings rather than relatives.
+- **Grain is the primary key.** One row per product, variant, review and policy;
+  one brand per merchant; one availability row per merchant × item × location.
 
 | Decision | Chose | Instead of | Why |
 |---|---|---|---|
@@ -208,25 +203,19 @@ location.
 | `productSources` | product | citing the cross-vendor join | a vendor mapping changes |
 
 - **Per-location rows aren't a choice.** A webhook reports one location; the total
-  can only be assembled from the others. The rollup sits on top of them rather than
-  replacing them.
+  can only be assembled from the others. The rollup sits on top, not instead.
 - **`sellable_online` exists in no source.** `inventory_quantity` reads 4 for the
-  charcoal Marlow because it sums a retail location that doesn't ship. The real
-  number is 0.
+  charcoal Marlow — it sums a retail location that doesn't ship. The real number is 0.
 - **`inventory_policy` stays on the variant.** Zero means "no" under `deny`, "yes,
   on backorder" under `continue`.
-- **A statistic is always subject-filtered.** One Review entity makes it easy to
-  pool product and brand reviews by accident, so Q3's split is computed over brand
-  reviews only; product reviews that mention the topic are cited and named, not
-  counted. Canonically that is one table with nullable typed foreign keys and a
-  check constraint rather than a polymorphic `subject_id`, so the database still
-  enforces that a review points at exactly one real thing.
-- **Brand, Policy and brand-level Reviews share no key.** Trustpilot's reviews carry
-  no `businessUnitId`. They belong together only because the same credentials
-  fetched them, which is why ingestion stamps it.
-- **Yotpo's `product_score` isn't stored.** It disagrees with the mean of the
-  reviews we hold — 4.2 against 4.0 — and a number we can't reconcile isn't one to
-  quote. Every entity draws from one source, so `as_of` means one thing.
+- **A statistic is always subject-filtered.** Q3's split is computed over brand
+  reviews only; product reviews are cited, not counted. Canonically: nullable typed
+  FKs and a check constraint, not a polymorphic `subject_id`.
+- **Brand, Policy and brand Reviews share no key.** Trustpilot carries no
+  `businessUnitId` — the same credentials fetched them, so ingestion stamps it.
+- **Yotpo's `product_score` isn't stored.** 4.2 against our reviews' 4.0; a number
+  we can't reconcile isn't one to quote.
+- **Every entity draws from one source**, so `as_of` means one thing.
 
 ## Reconciliation
 
@@ -254,13 +243,11 @@ Shopify. With these five, ownership is mostly a formality.
 | Policy | days | Shopify sweep, daily | One request a day |
 | Which SKUs are hot | hours | Klaviyo poll, hourly | Nothing extra — it rides a poll we already run |
 
-- **Only stock costs anything.** A merchant's ~12,600 inventory rows are ~51 calls
-  at 250 a page, so ~26 seconds of the shop's rate limit — and a 60s polling cycle
-  still lands near 90s worst case. The webhook does the work; the sweep only repairs
-  it.
-- **Stale data is visible, not hidden.** Every stock row carries `as_of`, and the
-  agent hedges a *yes* harder than a *no*: a wrong "in stock" fails at checkout, a
-  wrong "out of stock" just loses a sale.
+- **Only stock costs anything.** ~12,600 rows = ~51 calls = ~26s of the shop's rate
+  limit, so a 60s poll lands near 90s. The webhook does the work; the sweep repairs it.
+- **60s is a target, not a guarantee.** Every row carries `as_of`, and the agent hedges
+  a *yes* harder than a *no* — a wrong "in stock" fails at checkout, a wrong "out of
+  stock" just loses a sale.
 - **Not every SKU needs the same sweep.** Klaviyo's view and add-to-cart events name
   the SKUs shoppers are actually looking at. Those get swept first. On a new
   merchant it's the only such signal — the agent has no history yet.
