@@ -244,9 +244,18 @@ function retrieveAvailability(model, question) {
 		sellable_online: stock.quantity,
 		as_of: stock.as_of,
 		alternatives: inStock.map((v) => v.title),
+		// Product, variant, the item the variant stocks against, then every location
+		// weighed. Shopify's levels carry no id of their own — they are keyed by
+		// (item, location), so the pair is what points at the quantity, and citing the
+		// location alone would only evidence which ones ship.
 		citations: [
 			{ source: sourceOf(product.id), type: 'product', record_id: vendorId(product.id) },
 			{ source: sourceOf(variant.id), type: 'variant', record_id: vendorId(variant.id) },
+			{
+				source: sourceOf(variant.inventory_item_id),
+				type: 'inventory_item',
+				record_id: vendorId(variant.inventory_item_id),
+			},
 			...stock.location_ids.map((id) => ({
 				source: sourceOf(id),
 				type: 'location',
