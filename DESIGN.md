@@ -11,7 +11,7 @@
                           ▼
      connectors   three pools — live · scheduled · backfill, never shared
                           ▼
-     RAW          object storage, append-only, {merchant}/{source}/{date}
+     RAW          object storage, append-only, {merchant}/{source}/{date}/{batch}
                           ▼        normalisers — version guard, per-field owner
      CANONICAL    Postgres, six entities, real FKs
                           ▼        materialisers — recompute on change
@@ -56,7 +56,7 @@ from connection waits rather than from our work.
 
 | Constraint | Met? | Where it stands |
 |---|---|---|
-| **p95 < 200ms per read** | For three of the four a turn makes | Resolve, availability and brand are bounded key lookups. Reviews is a lookup *plus* a scan of that product's reviews — bounded today, not bounded in principle |
+| **p95 < 200ms per read** | Yes, once review verdicts are materialised | Resolve, availability and brand are lookups and small arithmetic. `serving_reviews` is keyed by (subject, topic) so the fetch is bounded too — the verdict is what still reads the texts, and that is the piece in *What I cut* |
 | **Inventory ≤ 60s stale** | In the happy path, not as a guarantee | The webhook gets there; a dropped one is silent until the sweep catches it |
 | **30 merchants, no cross-merchant degradation** | Yes, until the materialiser saturates | Shopify's limit is per-shop, so they don't contend at the vendor. They contend on our workers |
 
@@ -65,8 +65,9 @@ from connection waits rather than from our work.
   The design's job is to keep our share bounded and predictable, not to make it fast.
   I'd measure p95 per read type separately — one blended number hides which is
   drifting.
-- **The one read that isn't bounded is reviews.** A product with thousands of them
-  gets scanned on every request. The fix is the topic summary in *What I cut*.
+- **The unbounded step is the verdict, not the fetch.** Turning a product's review
+  texts into "runs large" is the only work that grows with review count. Materialise
+  it beside the count and mean and every read becomes a lookup.
 - **60s needs the webhook.** Polling lands near 90s at best — the sweep arithmetic
   is under Freshness. If 60s has to be a hard guarantee rather than a target, a
   stale read must either call Shopify live, which spends the 200ms, or decline to
@@ -87,16 +88,14 @@ Only Shopify pushes. The rest are polled.
 **Why they differ:** the vendor decides how, the data decides how often, the
 shopper decides how stale is OK.
 
-**What that costs us:**
-
 - **Only Shopify can say what changed.** `updated_at` gives us "everything since
   last sync". The review sources carry only `created_at`, so edits and deletes
   need a periodic full re-pull.
 - **Only Yotpo can size a backfill.** It returns `total`; the cursor sources don't.
   380k Klaviyo profiles is a strictly serial walk — that, not the reviews, is what
   makes onboarding slow.
-- **Everything lands raw first,** stamped with merchant, credential and endpoint. No
-  payload says which merchant it belongs to, and nothing downstream can recover it.
+- **Nothing says which merchant a payload belongs to,** so the merchant, credential
+  and endpoint get stamped on at ingest or they're gone.
 - **Webhooks are at-least-once and unordered.** The pack captures only
   `orders/updated`; in production the topics that matter are
   `inventory_levels/update` and `products/update`. Same mechanics, and a

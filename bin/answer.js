@@ -90,7 +90,7 @@ for (const q of questions) {
 	if (a.citations.length) {
 		const shown = a.citations
 			.slice(0, 8)
-			.map((c) => `${c.source}:${c.record_id}`)
+			.map((c) => `${c.source}:${c.type}:${c.record_id}`)
 			.join('  ')
 		const more = a.citations.length > 8 ? `  (+${a.citations.length - 8} more)` : ''
 		say(`      \x1b[2mcites ${shown}${more}\x1b[0m`)
